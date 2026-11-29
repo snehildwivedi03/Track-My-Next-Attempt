@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:32:01.063Z",
+  "updatedAt": "2026-11-29T13:41:59.996Z",
   "records": {
     "provisional::Indian Air Force::AFCAT": {
       "force": "Indian Air Force",
@@ -15,7 +15,7 @@
       "examDate": "2027-01-31T00:00:00.000Z",
       "closesOn": "2026-12-11T00:00:00.000Z",
       "firstSeen": "2026-11-02T12:47:56.307Z",
-      "lastSeen": "2026-11-28T22:32:00.307Z",
+      "lastSeen": "2026-11-29T13:41:59.201Z",
       "provisional": true,
       "admitCard": false,
       "origin": "thirdparty:govtjobsalert"
