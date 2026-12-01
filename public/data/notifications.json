@@ -19,44 +19,6 @@
       "provisional": true,
       "admitCard": false,
       "origin": "thirdparty:govtjobsalert"
-    },
-    "provisional::Indian Navy::SSC Officer::admit": {
-      "force": "Indian Navy",
-      "exam": "SSC Officer",
-      "subCode": "SSC Officer",
-      "title": "AVNL Executive Posts Interview Call Letter 2026Admit CardUpdated today",
-      "status": "ADMIT CARD (unconfirmed)",
-      "reason": "Admit card / hall ticket reported out – download and verify on the official site.",
-      "url": "https://govtjobsalert.in/avnl-executive-posts-interview-call-letter-2026/",
-      "hash": "996b82cbfd1428616e93d042601208107ef0b8867ee341cef1c4c6127ca14e85",
-      "emailed": true,
-      "pendingRetry": false,
-      "examDate": null,
-      "closesOn": "2026-12-02T00:00:00.000Z",
-      "firstSeen": "2026-11-16T13:04:52.631Z",
-      "lastSeen": "2026-11-16T13:04:52.631Z",
-      "provisional": true,
-      "admitCard": true,
-      "origin": "thirdparty:govtjobsalert"
-    },
-    "provisional::Indian Navy::SSC Officer": {
-      "force": "Indian Navy",
-      "exam": "SSC Officer",
-      "subCode": "SSC Officer",
-      "title": "Gujarat Police Technical Recruitment 2026",
-      "status": "UNCONFIRMED",
-      "reason": "Any bachelor’s degree entry (unconfirmed) – likely eligible; verify.",
-      "url": "https://testbook.com/news/gujarat-police-technical-jobs-recruitment-2026/",
-      "hash": "03ad59217a5b5b3b5ccaac8e6b8371dcf2e1c26e6e2708dee45128cbe4d5ede6",
-      "emailed": true,
-      "pendingRetry": false,
-      "examDate": null,
-      "closesOn": "2026-12-16T00:00:00.000Z",
-      "firstSeen": "2026-11-20T13:29:19.647Z",
-      "lastSeen": "2026-11-24T02:59:16.891Z",
-      "provisional": true,
-      "admitCard": false,
-      "origin": "thirdparty:testbook"
     }
   }
 }

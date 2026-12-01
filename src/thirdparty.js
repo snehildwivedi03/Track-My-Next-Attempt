@@ -50,6 +50,8 @@ function classifyTitle(title) {
   for (const source of SOURCES) {
     for (const exam of source.exams) {
       if (exam.match.test(title)) {
+        // Navy's loose official match ("technical", "executive") hits unrelated PSU/police posts.
+        if (source.force === 'Indian Navy' && !/\bnavy\b|\bnaval\b|\bnaic\b/i.test(title)) continue;
         return {
           force: source.force,
           exam: exam.exam,

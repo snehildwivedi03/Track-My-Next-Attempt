@@ -352,6 +352,13 @@ function pass(msg) {
   assert.ok(closesTarget.records.openEntry, 'an entry whose window is still open is retained');
   pass('ordinal dates parsed; stored closesOn retires closed-window entries (Army TGC fix)');
 
+  // 18. Non-Navy posts are not tagged Navy via its loose "technical/executive" match.
+  assert.strictEqual(classifyTitle('AVNL Executive Posts Interview Call Letter 2026'), null, 'AVNL not tagged Navy');
+  assert.strictEqual(classifyTitle('Gujarat Police Technical Recruitment 2026'), null, 'Gujarat Police not tagged Navy');
+  assert.ok(classifyTitle('Indian Navy SSC Officer Recruitment 2026 Notification'), 'real Navy entry still classifies');
+  assert.strictEqual(classifyTitle('AFCAT Notification 2027 Out @afcat.edcil.co.in, For 284 IAF AFCAT 1 Vacancies').exam, 'AFCAT', 'AFCAT unaffected');
+  pass('Navy matching requires a Navy cue');
+
   console.log('\nAll third-party tests passed.');
 })().catch((err) => {
   console.error('TEST FAILED:', err && err.stack ? err.stack : err);
