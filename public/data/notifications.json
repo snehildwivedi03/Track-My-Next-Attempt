@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:00:09.724Z",
+  "updatedAt": "2026-12-02T14:00:44.816Z",
   "records": {
     "provisional::Indian Air Force::AFCAT": {
       "force": "Indian Air Force",
@@ -15,10 +15,29 @@
       "examDate": "2027-01-31T00:00:00.000Z",
       "closesOn": "2026-12-11T00:00:00.000Z",
       "firstSeen": "2026-11-02T12:47:56.307Z",
-      "lastSeen": "2026-12-01T23:00:08.985Z",
+      "lastSeen": "2026-12-02T14:00:43.354Z",
       "provisional": true,
       "admitCard": false,
       "origin": "thirdparty:govtjobsalert"
+    },
+    "provisional::UPSC::CDS": {
+      "force": "UPSC",
+      "exam": "CDS",
+      "subCode": "CDS",
+      "title": "CDS 1 Notification 2027 Out @upsc.gov.in, 451 Vacancies, Apply Online Link Active @upsc.gov.in",
+      "status": "UNCONFIRMED",
+      "reason": "Any bachelor’s degree entry (unconfirmed) – likely eligible; verify.",
+      "url": "https://testbook.com/news/cds-notification-2027-out/",
+      "hash": "3bf5818ae431767e47610367cde188e28623e767a319a6288b2f79b0f3c96684",
+      "emailed": true,
+      "pendingRetry": false,
+      "examDate": "2027-04-11T00:00:00.000Z",
+      "closesOn": "2026-12-22T00:00:00.000Z",
+      "firstSeen": "2026-12-02T14:00:35.055Z",
+      "lastSeen": "2026-12-02T14:00:43.245Z",
+      "provisional": true,
+      "admitCard": false,
+      "origin": "thirdparty:testbook"
     }
   }
 }
