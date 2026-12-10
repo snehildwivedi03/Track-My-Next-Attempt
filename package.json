@@ -2,7 +2,7 @@
   "name": "trackmynextattempt",
   "version": "1.0.0",
   "private": true,
-  "description": "Indian government exam and recruitment notification tracker (runs on GitHub Actions, UI on Netlify).",
+  "description": "Indian government exam and recruitment notification tracker (runs on GitHub Actions, site on GitHub Pages).",
   "scripts": {
     "track": "node src/track.js",
     "test": "node test/tracker.test.js && node test/ui.test.js"
@@ -12,4 +12,5 @@
     "pdf-parse": "^1.1.1"
   }
 }
+
 

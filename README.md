@@ -2,7 +2,7 @@
 
 A **GitHub Actions** job runs **twice a day**, collects open government exam and
 recruitment notifications, and saves them to `public/data/notifications.json`.
-A small one-page site on **Netlify** shows them. No server, no database, no email.
+A small one-page site on **GitHub Pages** shows them. No server, no database, no email.
 
 ## What it tracks
 
@@ -37,8 +37,13 @@ Graduate, Post Graduate, Not stated), and can be searched and sorted.
 1. Push the repo to GitHub. The schedule in
    [`.github/workflows/track.yml`](.github/workflows/track.yml) runs at 10:00 and
    22:00 IST; start a manual run from the **Actions** tab (`workflow_dispatch`).
-2. On Netlify: new site from the repo. It reads [`netlify.toml`](netlify.toml)
-   (`publish = "public"`). Each tracker commit redeploys the site.
+2. In the repo go to **Settings > Pages**, and under **Build and deployment** set
+   **Source** to **GitHub Actions** (one time). The site then lives at
+   `https://<your-username>.github.io/<repo-name>/`.
+3. Run **TrackMyNextAttempt Tracker** once from the **Actions** tab. After it saves
+   the data it deploys [`public/`](public) through
+   [`.github/workflows/pages.yml`](.github/workflows/pages.yml); the same workflow
+   also redeploys whenever you push a change under `public/`.
 
 ## Local run
 
@@ -49,3 +54,4 @@ npm test
 ```
 
 > The official notification is always the final authority. Verify it before applying.
+

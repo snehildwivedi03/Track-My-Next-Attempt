@@ -1,0 +1,38 @@
+name: Deploy site to GitHub Pages
+
+on:
+  # Site code changes pushed by hand.
+  push:
+    branches: [main]
+    paths: ['public/**']
+  workflow_dispatch: {}
+  # Called by the tracker after it commits fresh data (bot pushes do not trigger `push`).
+  workflow_call: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # Always the newest main, not the commit that started the calling workflow.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
