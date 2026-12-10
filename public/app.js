@@ -40,6 +40,7 @@ let sort = 'major';
 const DAY = 86400000;
 const utcDay = (d) => Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate());
 const dayOf = (v) => {
+  if (!v) return null;
   const d = new Date(v);
   return isNaN(d) ? null : utcDay(d);
 };
