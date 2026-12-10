@@ -11,7 +11,10 @@ function load() {
     const data = JSON.parse(fs.readFileSync(FILE, 'utf8'));
     if (!data.records) data.records = {};
     // Records from the old eligibility-based tracker have no category; drop them.
-    for (const [k, r] of Object.entries(data.records)) if (!r.category) delete data.records[k];
+    for (const [k, r] of Object.entries(data.records)) {
+      if (!r.category) delete data.records[k];
+      else delete r.emailed;
+    }
     return data;
   } catch {
     return { updatedAt: null, records: {} };

@@ -2,6 +2,7 @@
 
 const listEl = document.getElementById('list');
 const filtersEl = document.getElementById('filters');
+const qualsEl = document.getElementById('quals');
 const updatedEl = document.getElementById('updated');
 const searchEl = document.getElementById('q');
 const sortEl = document.getElementById('sort');
@@ -25,6 +26,18 @@ const CATS = [
 ];
 const CAT = Object.fromEntries(CATS.map((c) => [c.id, c]));
 
+// Education levels (see QUALS in src/categories.js).
+const QUALS = [
+  { id: '10th', label: '10th Pass' },
+  { id: '12th', label: '12th Pass' },
+  { id: 'iti', label: 'ITI' },
+  { id: 'diploma', label: 'Diploma' },
+  { id: 'graduate', label: 'Graduate' },
+  { id: 'pg', label: 'Post Graduate' },
+  { id: 'none', label: 'Not stated' },
+];
+const hasQual = (r, id) => (id === 'none' ? !(r.quals || []).length : (r.quals || []).includes(id));
+
 // Real service logos for defence entries that name the service.
 const FORCE_LOGO = [
   [/\bair\s*force\b|\bafcat\b|\biaf\b/i, 'images/Airforce.png'],
@@ -34,6 +47,7 @@ const FORCE_LOGO = [
 
 let records = [];
 let filter = 'ALL';
+let qual = 'ALL';
 let query = '';
 let sort = 'major';
 
@@ -81,14 +95,15 @@ function safeUrl(u) {
   return /^https?:\/\//i.test(u || '') ? u : '#';
 }
 
+const inCategory = (r) => (filter === 'ADMIT' ? !!r.admitCard : filter === 'ALL' || r.category === filter);
+const inQual = (r) => qual === 'ALL' || hasQual(r, qual);
+
 function visible() {
   const q = query.trim().toLowerCase();
   const rows = records
     .filter((r) => !isExpired(r))
-    .filter((r) => {
-      if (filter === 'ADMIT') return !!r.admitCard;
-      return filter === 'ALL' || r.category === filter;
-    })
+    .filter(inCategory)
+    .filter(inQual)
     .filter((r) => !q || `${r.title} ${(CAT[r.category] || {}).label || ''} ${r.exam || ''}`.toLowerCase().includes(q));
 
   const first = (a, b) => new Date(b.firstSeen) - new Date(a.firstSeen);
@@ -103,20 +118,34 @@ function visible() {
   return rows.sort(first);
 }
 
+function chipHtml(attr, c, active) {
+  return `<button type="button" ${attr}="${esc(c.id)}" class="${active ? 'active' : ''}">${esc(c.label)} <span class="n">${c.n}</span></button>`;
+}
+
+// Each row's counts respect the other row's selection, so a chip never promises
+// results that the active filter would hide.
 function renderFilters() {
   const live = records.filter((r) => !isExpired(r));
-  const chips = [{ id: 'ALL', label: 'All', n: live.length }];
+
+  const byQual = live.filter(inQual);
+  const chips = [{ id: 'ALL', label: 'All', n: byQual.length }];
   for (const c of CATS) {
-    const n = live.filter((r) => r.category === c.id).length;
+    const n = byQual.filter((r) => r.category === c.id).length;
     if (n) chips.push({ id: c.id, label: c.label, n });
   }
-  const admits = live.filter((r) => r.admitCard).length;
+  const admits = byQual.filter((r) => r.admitCard).length;
   if (admits) chips.push({ id: 'ADMIT', label: 'Admit Cards', n: admits });
   if (!chips.some((c) => c.id === filter)) filter = 'ALL';
+  filtersEl.innerHTML = chips.map((c) => chipHtml('data-f', c, c.id === filter)).join('');
 
-  filtersEl.innerHTML = chips
-    .map((c) => `<button type="button" data-f="${esc(c.id)}" class="${c.id === filter ? 'active' : ''}">${esc(c.label)} <span class="n">${c.n}</span></button>`)
-    .join('');
+  const byCat = live.filter(inCategory);
+  const qchips = [{ id: 'ALL', label: 'Any', n: byCat.length }];
+  for (const c of QUALS) {
+    const n = byCat.filter((r) => hasQual(r, c.id)).length;
+    if (n) qchips.push({ id: c.id, label: c.label, n });
+  }
+  if (!qchips.some((c) => c.id === qual)) qual = 'ALL';
+  qualsEl.innerHTML = qchips.map((c) => chipHtml('data-q', c, c.id === qual)).join('');
 }
 
 function render() {
@@ -133,6 +162,7 @@ function render() {
         `<span class="tag cat" style="border-color:${c.color};color:${c.color}">${esc(c.label)}</span>`,
         r.admitCard ? '<span class="tag admit">ADMIT CARD</span>' : '',
         r.posts ? `<span class="posts">${esc(Number(r.posts).toLocaleString('en-IN'))} posts</span>` : '',
+        (r.quals || []).length ? `<span class="quals">${esc(r.quals.map((q) => (QUALS.find((x) => x.id === q) || { label: q }).label).join(', '))}</span>` : '',
         closingText(r),
         r.firstSeen ? `<span class="when">notified ${esc(fmtDate(r.firstSeen))}</span>` : '',
       ].join('');
@@ -170,6 +200,12 @@ filtersEl.addEventListener('click', (e) => {
   const b = e.target.closest('button[data-f]');
   if (!b) return;
   filter = b.dataset.f;
+  render();
+});
+qualsEl.addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-q]');
+  if (!b) return;
+  qual = b.dataset.q;
   render();
 });
 searchEl.addEventListener('input', () => {

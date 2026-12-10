@@ -1,6 +1,6 @@
 'use strict';
 
-// Display order is also the order used in the email digest and the site chips.
+// Display order is also the order of the site chips.
 const CATEGORIES = [
   { id: 'defence', label: 'Defence' },
   { id: 'upsc', label: 'UPSC' },
@@ -111,4 +111,60 @@ const SIGNAL = /notification|recruitment|apply|online\s*form|vacanc|bharti|advt|
 
 const ADMIT = /admit\s*card|hall\s*ticket|e-?admit|call\s*letter/i;
 
-module.exports = { CATEGORIES, EXAMS, categorize, matchExam, isUpdatePost, NOISE, SIGNAL, ADMIT };
+// Education levels a post asks for (the site's qualification filter).
+const QUALS = ['10th', '12th', 'iti', 'diploma', 'graduate', 'pg'];
+
+// Aggregator qualification labels -> level. An engineering degree is a graduate level.
+const QUAL_LABELS = { '10th': '10th', '12th': '12th', iti: 'iti', diploma: 'diploma', graduate: 'graduate', engineering: 'graduate', pg: 'pg' };
+
+// Known exams' usual requirement, for listings that do not state one.
+const EXAM_QUALS = {
+  CDS: ['graduate'], NDA: ['12th'], AFCAT: ['graduate'], 'Army TGC': ['graduate'], 'CAPF AC': ['graduate'],
+  'UPSC CSE': ['graduate'], 'UPSC ESE': ['graduate'],
+  'SSC CGL': ['graduate'], 'SSC CHSL': ['12th'], 'SSC MTS': ['10th'], 'SSC GD': ['10th'], 'SSC CPO': ['graduate'],
+  'SSC JE': ['diploma', 'graduate'], 'SSC Stenographer': ['12th'],
+  'RRB NTPC': ['graduate'], 'RRB NTPC UG': ['12th'], 'RRB Group D': ['10th', 'iti'], 'RRB ALP': ['iti', 'diploma', 'graduate'],
+  'RRB JE': ['diploma', 'graduate'], 'RRB Technician': ['iti', 'diploma'], 'RRB Paramedical': ['graduate'], RPF: ['10th', 'graduate'],
+  'IBPS RRB PO': ['graduate'], 'IBPS RRB Clerk': ['graduate'], 'IBPS PO': ['graduate'], 'IBPS Clerk': ['graduate'], 'IBPS SO': ['graduate'],
+  'SBI PO': ['graduate'], 'SBI Clerk': ['graduate'], 'RBI Grade B': ['graduate'], 'RBI Assistant': ['graduate'],
+  CTET: ['graduate'], 'UGC NET': ['pg'], GATE: ['graduate'],
+};
+
+// "PSU · ITI, Diploma · 38 Posts" -> ['iti', 'diploma'].
+function parseQuals(meta) {
+  const out = new Set();
+  for (const seg of String(meta || '').split('\u00b7').slice(1)) {
+    for (const tok of seg.split(',')) {
+      const q = QUAL_LABELS[tok.trim().toLowerCase()];
+      if (q) out.add(q);
+    }
+  }
+  return [...out];
+}
+
+// Last resort: read the level out of the title text.
+function inferQuals(text) {
+  const t = String(text || '');
+  const out = [];
+  if (/\b10th\b|matriculation/i.test(t)) out.push('10th');
+  if (/\b12th\b|intermediate|\+2\b/i.test(t)) out.push('12th');
+  if (/\biti\b/i.test(t)) out.push('iti');
+  if (/diploma/i.test(t)) out.push('diploma');
+  if (/(?<!post[\s-]?)graduate|degree|b\.?tech/i.test(t)) out.push('graduate');
+  if (/post[\s-]?graduate|\bpg\b|master|m\.?tech/i.test(t)) out.push('pg');
+
+  // Roles whose level is implied (a doctor holds a degree, a fitter an ITI).
+  const add = (q) => out.includes(q) || out.push(q);
+  if (/\b(fitter|electrician|welder|wireman|machinist|turner|mechanic)\b/i.test(t)) add('iti');
+  if (/\b(medical\s*officer|resident|house\s*(?:staff|surgeon)|specialist|consultant|gdmo|sub[\s-]?inspector|tgt|officer|manager|scientist|engineer|judge)\b/i.test(t)) add('graduate');
+  if (/\b(professor|lecturer|pgt|jrf|research\s*associate)\b/i.test(t)) add('pg');
+  return out;
+}
+
+function qualsFor(exam, parsed, text) {
+  if (parsed && parsed.length) return parsed;
+  if (exam && EXAM_QUALS[exam.id]) return EXAM_QUALS[exam.id];
+  return inferQuals(text);
+}
+
+module.exports = { CATEGORIES, EXAMS, QUALS, categorize, matchExam, isUpdatePost, parseQuals, inferQuals, qualsFor, NOISE, SIGNAL, ADMIT };

@@ -34,10 +34,7 @@ const PRUNE_DAYS_UNDATED = 14;
 // Admit cards the aggregator last updated longer ago than this are ignored.
 const ADMIT_MAX_AGE_DAYS = 14;
 
-// One digest email per run; anything beyond this waits for the next run.
-const MAX_EMAIL_ITEMS = 40;
-
 // New listings get one detail-page read (deadline / exam date); bounded per run.
 const MAX_DETAIL_FETCHES = 30;
 
-module.exports = { FEEDS, PRUNE_DAYS_DATED, PRUNE_DAYS_UNDATED, ADMIT_MAX_AGE_DAYS, MAX_EMAIL_ITEMS, MAX_DETAIL_FETCHES };
+module.exports = { FEEDS, PRUNE_DAYS_DATED, PRUNE_DAYS_UNDATED, ADMIT_MAX_AGE_DAYS, MAX_DETAIL_FETCHES };

@@ -1,9 +1,7 @@
 'use strict';
 
-// No network and no test framework: global.fetch is mocked and DRY_RUN stops emails.
+// No network and no test framework: global.fetch is mocked.
 // Run with:  npm test
-
-process.env.DRY_RUN = '1';
 
 const assert = require('assert');
 
@@ -21,6 +19,9 @@ const PAGE = `<html><body>
   ${card('/sbi-so', 'SBI Specialist Officer Recruitment 2026', 'Banking · 60 Posts', 'Last date 20 Dec')}
   ${card('/tgt', 'Sainik School Kapurthala TGT Maths Recruitment 2026', 'Defence · 2 Posts', 'Last date 11 Jan 2027')}
   ${card('/up-si', 'UP Police SI Recruitment 2026', 'Uttar Pradesh · Graduate · 4000 Posts', 'Last date 30 Dec')}
+  ${card('/psu-iti', 'IFFCO Paradeep Apprentice Recruitment 2026', 'PSU · ITI, Diploma', 'Last date 15 Dec')}
+  ${card('/up-12th', 'UP Anganwadi Worker Recruitment 2026', 'Uttar Pradesh · 12th · 472 Posts', 'Last date 29 Dec')}
+  ${card('/eng', 'BEL Senior Assistant Engineer Recruitment 2026', 'Defence · Graduate, Engineering · 5 Posts', 'Last date 29 Dec')}
   ${card('/exam-date', 'SSC CGL Exam Date 2026', 'SSC', '')}
   ${card('/other-admit', 'CSIR NEIST Driver Admit Card 2026', 'Central Govt', '', '<span class="gja-hc-type">Admit Card</span><span class="gja-hc-when">Updated 8 Dec</span>')}
   ${card('/cds-admit', 'UPSC CDS Admit Card 2026', 'UPSC', '', '<span class="gja-hc-type">Admit Card</span><span class="gja-hc-when">Updated 1 Oct</span>')}
@@ -50,10 +51,9 @@ global.fetch = async (url) => {
   return { ok: true, status: 200, text: async () => html, arrayBuffer: async () => Buffer.from(html) };
 };
 
-const { categorize, matchExam, isUpdatePost } = require('../src/categories');
+const { categorize, matchExam, isUpdatePost, parseQuals, inferQuals } = require('../src/categories');
 const { collectListings, editionOf } = require('../src/feeds');
-const { merge, emailPending } = require('../src/track');
-const { buildDigest } = require('../src/email');
+const { merge } = require('../src/track');
 const { prune } = require('../src/store');
 const { dueDate, newestDate, applicationDeadline, isApplicationClosed, examDate, hasPassed, cleanState } = require('../src/cleaner');
 
@@ -109,45 +109,34 @@ const pass = (m) => console.log('PASS:', m);
   assert.ok(by(/CHSL/)[0].admitCard);
   assert.strictEqual(by(/Sainik/)[0].category, 'teaching');
   assert.strictEqual(by(/UP Police/)[0].category, 'police');
-  pass('collection, dedupe, supersession, lifecycle');
+  assert.deepStrictEqual(by(/IFFCO/)[0].quals, ['iti', 'diploma'], 'qualifications read from the card');
+  assert.deepStrictEqual(by(/Anganwadi/)[0].quals, ['12th']);
+  assert.deepStrictEqual(by(/BEL Senior/)[0].quals, ['graduate'], 'engineering degree counts as graduate');
+  assert.deepStrictEqual(by(/RRB ALP/)[0].quals, ['iti', 'diploma', 'graduate'], 'known exam without a label falls back to its usual level');
+  assert.deepStrictEqual(by(/CHSL/)[0].quals, ['12th']);
+  pass('collection, dedupe, supersession, lifecycle, qualifications');
 
-  // 5. First run records what is open without emailing it.
+  // 5. Qualification parsing.
+  assert.deepStrictEqual(parseQuals('Defence · PG, Engineering · 14 Posts'), ['pg', 'graduate']);
+  assert.deepStrictEqual(parseQuals('Railway · 410 Posts'), []);
+  assert.deepStrictEqual(inferQuals('Post Graduate Teacher, 10th pass helper'), ['10th', 'pg']);
+  assert.deepStrictEqual(inferQuals('Graduate Apprentice 2026'), ['graduate']);
+  assert.deepStrictEqual(inferQuals('MCD Hospital Senior Resident 2026'), ['graduate']);
+  assert.deepStrictEqual(inferQuals('Railway Apprentice Fitter & More'), ['iti']);
+  assert.deepStrictEqual(inferQuals('AIIMS Professor, Additional Professor'), ['pg']);
+  assert.deepStrictEqual(inferQuals('Sikkim WCSC&DWD Recruitment 2026'), [], 'no guess without a signal');
+  pass('qualification parsing');
+
+  // 6. New listings are stored with timestamps and refreshed (not duplicated) next run.
   const state = { records: {} };
-  const first = items.filter((i) => !/CHSL/.test(i.title));
-  await merge(state, first, true);
-  assert.ok(Object.values(state.records).every((r) => r.emailed), 'baseline entries are not emailed');
-  assert.strictEqual(await emailPending(state), 0);
-  pass('baseline run sends nothing');
-
-  // 6. A new notification becomes a pending record and goes out in ONE digest.
-  const more = [
-    { key: 'k1', title: 'SSC GD Recruitment 2027', url: 'https://x.test/1', site: 'govtjobsalert', category: 'ssc', admitCard: false, posts: 100, closesOn: '2027-01-20T00:00:00.000Z', examDate: null, exam: null },
-    { key: 'k2', title: 'IBPS Clerk Recruitment 2027', url: 'https://x.test/2', site: 'govtjobsalert', category: 'banking', admitCard: false, posts: null, closesOn: '2027-01-21T00:00:00.000Z', examDate: null, exam: null },
-  ];
-  await merge(state, more, false);
-  const pending = Object.values(state.records).filter((r) => !r.emailed);
-  assert.strictEqual(pending.length, 2);
-  const mail = buildDigest(pending);
-  assert.ok(/^2 new govt notifications/.test(mail.subject), mail.subject);
-  assert.ok(mail.text.includes('https://x.test/1') && mail.text.includes('== Banking =='));
-  assert.ok(mail.html.includes('<a href="https://x.test/2">'));
-  assert.strictEqual(await emailPending(state), 2);
-  assert.ok(Object.values(state.records).every((r) => r.emailed));
-  assert.strictEqual(await emailPending(state), 0, 'nothing is emailed twice');
-  pass('digest email, sent once');
-
-  // 7. A failed send is retried next run instead of being lost.
-  const saved = [process.env.DRY_RUN, process.env.SMTP_USER, process.env.SMTP_PASS];
-  delete process.env.DRY_RUN;
-  delete process.env.SMTP_USER;
-  delete process.env.SMTP_PASS;
-  const retryState = { records: {} };
-  await merge(retryState, more, false);
-  assert.strictEqual(await emailPending(retryState), 0, 'send failed');
-  assert.ok(Object.values(retryState.records).every((r) => !r.emailed), 'still pending');
-  process.env.DRY_RUN = saved[0];
-  assert.strictEqual(await emailPending(retryState), 2, 'retried once email works');
-  pass('failed send is retried');
+  const added = await merge(state, items);
+  assert.strictEqual(added, items.length);
+  assert.ok(Object.values(state.records).every((r) => r.firstSeen && r.lastSeen && !('emailed' in r)));
+  assert.ok(Object.values(state.records).some((r) => r.quals && r.quals.includes('iti')), 'quals are stored');
+  const firstSeen = Object.values(state.records)[0].firstSeen;
+  assert.strictEqual(await merge(state, items), 0, 'second run adds nothing');
+  assert.strictEqual(Object.values(state.records)[0].firstSeen, firstSeen, 'firstSeen is kept');
+  pass('merge keeps one record per notification');
 
   // 8. Lifecycle: stored deadlines / exam dates retire entries; ordinal dates parse.
   assert.strictEqual(newestDate('apply by 11th June 2026', NOW).getUTCDate(), 11);

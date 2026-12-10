@@ -3,7 +3,7 @@
 const cheerio = require('cheerio');
 const { FEEDS, ADMIT_MAX_AGE_DAYS } = require('./config');
 const { httpGet } = require('./fetcher');
-const { categorize, matchExam, isUpdatePost, NOISE, SIGNAL, ADMIT } = require('./categories');
+const { categorize, matchExam, isUpdatePost, parseQuals, qualsFor, NOISE, SIGNAL, ADMIT } = require('./categories');
 const { dueDate, applicationDeadline, hasPassed } = require('./cleaner');
 
 const clean = (s) => String(s || '').replace(/\s+/g, ' ').trim();
@@ -33,6 +33,7 @@ function extractCards($, base) {
       title,
       url,
       label: clean(meta.split('\u00b7')[0]),
+      quals: parseQuals(meta),
       posts: posts ? Number(posts[1].replace(/,/g, '')) : null,
       dueText: clean($a.find('.gja-hc-due').text()),
       whenText: clean($a.find('.gja-hc-when').text()),
@@ -97,6 +98,7 @@ function toItem(raw, feed, now) {
     category: exam && exam.cat ? exam.cat : categorize(`${title} ${raw.fullTitle}`, raw.label),
     admitCard: admit,
     posts: raw.posts,
+    quals: qualsFor(exam, raw.quals, `${title} ${raw.fullTitle}`),
     closesOn: raw.due ? raw.due.toISOString() : null,
     examDate: null,
     exam,
@@ -132,6 +134,7 @@ function dedupe(items) {
       // Structured cards carry deadlines/post counts; keep those over bare links.
       if (!prev.closesOn && it.closesOn) prev.closesOn = it.closesOn;
       if (!prev.posts && it.posts) prev.posts = it.posts;
+      if (!prev.quals.length && it.quals.length) prev.quals = it.quals;
       if (prev.site !== 'govtjobsalert' && it.site === 'govtjobsalert') {
         prev.title = it.title;
         prev.url = it.url;

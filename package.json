@@ -5,14 +5,11 @@
   "description": "Indian government exam and recruitment notification tracker (runs on GitHub Actions, UI on Netlify).",
   "scripts": {
     "track": "node src/track.js",
-    "track:dry": "DRY_RUN=1 node src/track.js",
     "test": "node test/tracker.test.js && node test/ui.test.js"
   },
   "dependencies": {
     "cheerio": "^1.0.0",
-    "nodemailer": "^6.9.14",
     "pdf-parse": "^1.1.1"
   }
 }
-
 
