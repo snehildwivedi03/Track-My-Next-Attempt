@@ -3,127 +3,181 @@
 const listEl = document.getElementById('list');
 const filtersEl = document.getElementById('filters');
 const updatedEl = document.getElementById('updated');
+const searchEl = document.getElementById('q');
+const sortEl = document.getElementById('sort');
+
+const REFRESH_MS = 10 * 60 * 1000;
+
+// Mirrors src/categories.js (display order = chip order). `icon` is an SVG path
+// drawn with currentColor; `color` tints the icon and the card edge.
+const CATS = [
+  { id: 'defence', label: 'Defence', color: '#4b5320', icon: 'M12 3l7 2.5v5.5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V5.5zM12 8.500l1.100 2.300 2.500.3-1.800 1.700.5 2.500-2.300-1.200-2.300 1.200.5-2.500-1.800-1.700 2.500-.3z' },
+  { id: 'upsc', label: 'UPSC', color: '#6a1b1b', icon: 'M3 10l9-6 9 6zM5.500 10v8M9.500 10v8M14.500 10v8M18.500 10v8M3 20.500h18' },
+  { id: 'ssc', label: 'SSC', color: '#7a4b00', icon: 'M7 3h7l4 4v14H7zM14 3v4h4M9.500 12h6M9.500 15.500h6' },
+  { id: 'railway', label: 'Railways', color: '#1b3a6b', icon: 'M8 3h8a2 2 0 012 2v9a3 3 0 01-3 3H9a3 3 0 01-3-3V5a2 2 0 012-2zM6 10.500h12M9 21l2-4M15 21l-2-4M9 14h.01M15 14h.01' },
+  { id: 'banking', label: 'Banking', color: '#0b6b4f', icon: 'M12 3a9 9 0 100 18 9 9 0 000-18zM8.500 8h7M8.500 11h7M8.500 8c4.500 0 4.500 5.500 0 5.500l5 3.500' },
+  { id: 'psu', label: 'PSU & Engineering', color: '#5a3a82', icon: 'M3 21V10l6 4v-4l6 4V6h3v15zM7 17h.01M12 17h.01' },
+  { id: 'police', label: 'Police', color: '#1d4f91', icon: 'M12 3l2.400 5 5.600.7-4.100 3.800 1 5.500L12 15.300 7.100 18l1-5.500L4 8.700 9.600 8z' },
+  { id: 'teaching', label: 'Teaching', color: '#8a4b12', icon: 'M2 9l10-5 10 5-10 5zM6 11.500v4.500c0 1.500 3 3 6 3s6-1.500 6-3v-4.500M22 9v6' },
+  { id: 'medical', label: 'Medical', color: '#a31d3a', icon: 'M9 3h6v6h6v6h-6v6H9v-6H3V9h6z' },
+  { id: 'state', label: 'State Govt', color: '#2f6f6f', icon: 'M12 21s7-6.200 7-11a7 7 0 10-14 0c0 4.800 7 11 7 11zM12 12.500a2.500 2.500 0 100-5 2.500 2.500 0 000 5z' },
+  { id: 'central', label: 'Central Govt', color: '#444', icon: 'M5 21V4M5 4h12l-2.500 4L17 12H5' },
+];
+const CAT = Object.fromEntries(CATS.map((c) => [c.id, c]));
+
+// Real service logos for defence entries that name the service.
+const FORCE_LOGO = [
+  [/\bair\s*force\b|\bafcat\b|\biaf\b/i, 'images/Airforce.png'],
+  [/\bnavy\b|\bnaval\b/i, 'images/Navy.png'],
+  [/\barmy\b|\btgc\b/i, 'images/army.png'],
+];
 
 let records = [];
 let filter = 'ALL';
+let query = '';
+let sort = 'new';
 
-// Force logos: real images for the three services, SVG shield fallback for UPSC.
-// Filenames are case-sensitive on the Netlify (Linux) host.
-const ICONS = {
-  navy: '<img class="ficon" src="images/Navy.png" alt="" aria-hidden="true" />',
-  air: '<img class="ficon" src="images/Airforce.png" alt="" aria-hidden="true" />',
-  army: '<img class="ficon" src="images/army.png" alt="" aria-hidden="true" />',
-  upsc:
-    '<svg class="ficon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 2v6c0 4-3 7-7 9-4-2-7-5-7-9V5z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v6M9 11h6" stroke="currentColor" stroke-width="1.7"/></svg>',
+const DAY = 86400000;
+const utcDay = (d) => Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate());
+const dayOf = (v) => {
+  const d = new Date(v);
+  return isNaN(d) ? null : utcDay(d);
 };
 
-function forceMeta(force) {
-  const f = String(force || '').toLowerCase();
-  if (f.includes('navy')) return { cls: 'force-navy', icon: ICONS.navy };
-  if (f.includes('air')) return { cls: 'force-air', icon: ICONS.air };
-  if (f.includes('army')) return { cls: 'force-army', icon: ICONS.army };
-  return { cls: 'force-upsc', icon: ICONS.upsc };
-}
-
-function tagClass(status) {
-  if (status === 'ELIGIBLE') return 'ok';
-  if (status === 'NOT ELIGIBLE') return 'no';
-  return 'maybe';
-}
-
-// A record is dead once its application window has closed or its exam day is past
-// (compared whole-day, UTC). The tracker prunes these from the JSON, but this is a
-// front-end safety net so a stale entry is never shown even if a run hasn't cleaned
-// it yet. Admit cards are exempt from the deadline check (their window is over by
-// design) but still hidden once the exam date passes.
+// Safety net: the tracker prunes closed entries, but never show one that slipped through.
 function isExpired(r) {
-  const today = Date.UTC(new Date().getUTCFullYear(), new Date().getUTCMonth(), new Date().getUTCDate());
-  const passed = (v) => {
-    if (!v) return false;
-    const d = new Date(v);
-    if (isNaN(d)) return false;
-    return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()) < today;
-  };
-  if (passed(r.examDate)) return true;
-  if (!r.admitCard && passed(r.closesOn)) return true;
-  return false;
+  const today = utcDay(new Date());
+  const closes = dayOf(r.closesOn);
+  const exam = dayOf(r.examDate);
+  if (exam !== null && exam < today) return true;
+  return !r.admitCard && closes !== null && closes < today;
 }
 
-function render() {
-  const rows = records
-    .filter((r) => !isExpired(r))
-    .filter((r) => {
-      if (filter === 'ALL') return true;
-      const isAdmit = !!r.admitCard || /admit\s*card/i.test(r.status || '');
-      if (filter === 'ADMIT CARD') return isAdmit;
-      // "Uncertain" groups both official eligibility-uncertain and third-party
-      // unconfirmed (provisional) entries -- the ones alerted but not yet scored.
-      if (filter === 'UNCERTAIN') return !isAdmit && /uncertain|unconfirmed/i.test(r.status || '');
-      return r.status === filter;
-    })
-    .sort((a, b) => new Date(b.lastSeen) - new Date(a.lastSeen));
-
-  if (!rows.length) {
-    listEl.innerHTML = '<p class="empty">no notifications tracked right now.</p>';
-    return;
+function iconFor(r) {
+  const c = CAT[r.category] || CAT.central;
+  if (r.category === 'defence') {
+    const logo = FORCE_LOGO.find(([re]) => re.test(r.title));
+    if (logo) return `<img class="ficon" src="${logo[1]}" alt="" aria-hidden="true" />`;
   }
-
-  listEl.innerHTML = rows
-    .map(
-      (r) => {
-        const m = forceMeta(r.force);
-        const isAdmit = !!r.admitCard || /admit\s*card/i.test(r.status || '');
-        const admitBadge = isAdmit ? '<span class="tag admit">ADMIT CARD</span>' : '';
-        const provBadge = r.provisional ? '<span class="tag prov">UNCONFIRMED</span>' : '';
-        return `
-      <div class="item ${m.cls}${isAdmit ? ' is-admit' : ''}">
-        <div class="top">
-          <span class="title">${m.icon}${esc(r.force)} &middot; ${esc(r.exam)} &middot; ${esc(r.subCode)}${
-        r.changed ? ' (updated)' : ''
-      }</span>
-          <span class="tags">${admitBadge}${provBadge}<span class="tag ${tagClass(r.status)}">${esc(r.status)}</span></span>
-        </div>
-        ${r.firstSeen ? `<div class="meta date">notified ${esc(fmtDate(r.firstSeen))}</div>` : ''}
-        <div class="meta">${esc(r.title || '')}</div>
-        <div class="reason">${esc(r.reason || '')}</div>
-        <div class="meta"><a href="${esc(r.url)}" target="_blank" rel="noopener">official notification &rarr;</a></div>
-      </div>`;
-      }
-    )
-    .join('');
+  return `<svg class="ficon" viewBox="0 0 24 24" aria-hidden="true" style="color:${c.color}"><path d="${c.icon}" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 }
 
 function fmtDate(v) {
   const d = new Date(v);
-  return isNaN(d) ? '' : d.toLocaleDateString(undefined, { day: '2-digit', month: 'short', year: 'numeric' });
+  return isNaN(d) ? '' : d.toLocaleDateString(undefined, { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' });
+}
+
+function closingText(r) {
+  const closes = dayOf(r.closesOn);
+  if (r.admitCard || closes === null) return '';
+  const left = Math.round((closes - utcDay(new Date())) / DAY);
+  if (left <= 0) return '<span class="due urgent">closes today</span>';
+  if (left <= 3) return `<span class="due urgent">closes in ${left} day${left === 1 ? '' : 's'}</span>`;
+  return `<span class="due">last date ${esc(fmtDate(r.closesOn))}</span>`;
+}
+
+function safeUrl(u) {
+  return /^https?:\/\//i.test(u || '') ? u : '#';
+}
+
+function visible() {
+  const q = query.trim().toLowerCase();
+  const rows = records
+    .filter((r) => !isExpired(r))
+    .filter((r) => {
+      if (filter === 'ADMIT') return !!r.admitCard;
+      return filter === 'ALL' || r.category === filter;
+    })
+    .filter((r) => !q || `${r.title} ${(CAT[r.category] || {}).label || ''} ${r.exam || ''}`.toLowerCase().includes(q));
+
+  const first = (a, b) => new Date(b.firstSeen) - new Date(a.firstSeen);
+  if (sort === 'closing') {
+    const key = (r) => (r.closesOn && !r.admitCard ? dayOf(r.closesOn) : Infinity);
+    return rows.sort((a, b) => (key(a) === key(b) ? first(a, b) : key(a) - key(b)));
+  }
+  return rows.sort(first);
+}
+
+function renderFilters() {
+  const live = records.filter((r) => !isExpired(r));
+  const chips = [{ id: 'ALL', label: 'All', n: live.length }];
+  for (const c of CATS) {
+    const n = live.filter((r) => r.category === c.id).length;
+    if (n) chips.push({ id: c.id, label: c.label, n });
+  }
+  const admits = live.filter((r) => r.admitCard).length;
+  if (admits) chips.push({ id: 'ADMIT', label: 'Admit Cards', n: admits });
+  if (!chips.some((c) => c.id === filter)) filter = 'ALL';
+
+  filtersEl.innerHTML = chips
+    .map((c) => `<button type="button" data-f="${esc(c.id)}" class="${c.id === filter ? 'active' : ''}">${esc(c.label)} <span class="n">${c.n}</span></button>`)
+    .join('');
+}
+
+function render() {
+  renderFilters();
+  const rows = visible();
+  if (!rows.length) {
+    listEl.innerHTML = '<p class="empty">no notifications match.</p>';
+    return;
+  }
+  listEl.innerHTML = rows
+    .map((r) => {
+      const c = CAT[r.category] || CAT.central;
+      const bits = [
+        `<span class="tag cat" style="border-color:${c.color};color:${c.color}">${esc(c.label)}</span>`,
+        r.admitCard ? '<span class="tag admit">ADMIT CARD</span>' : '',
+        r.posts ? `<span class="posts">${esc(Number(r.posts).toLocaleString('en-IN'))} posts</span>` : '',
+        closingText(r),
+        r.firstSeen ? `<span class="when">notified ${esc(fmtDate(r.firstSeen))}</span>` : '',
+      ].join('');
+      return `
+      <a class="item${r.admitCard ? ' is-admit' : ''}" style="--accent:${c.color}" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">
+        <span class="ico">${iconFor(r)}</span>
+        <span class="body">
+          <span class="title">${esc(r.title)}</span>
+          <span class="meta">${bits}</span>
+        </span>
+      </a>`;
+    })
+    .join('');
 }
 
 function esc(s) {
-  return String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
-function buildFilters() {
-  const opts = ['ALL', 'ADMIT CARD', 'ELIGIBLE', 'NOT ELIGIBLE', 'UNCERTAIN'];
-  filtersEl.innerHTML = opts
-    .map((o) => `<button data-f="${o}"${o === filter ? ' class="active"' : ''}>${o.toLowerCase()}</button>`)
-    .join('');
-  filtersEl.querySelectorAll('button').forEach((b) =>
-    b.addEventListener('click', () => {
-      filter = b.dataset.f;
-      buildFilters();
-      render();
-    })
-  );
-}
-
-fetch('data/notifications.json?t=' + Date.now())
-  .then((r) => r.json())
-  .then((data) => {
+async function load() {
+  try {
+    const res = await fetch('data/notifications.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const data = await res.json();
     records = Object.values(data.records || {});
-    updatedEl.textContent = data.updatedAt ? 'updated ' + new Date(data.updatedAt).toLocaleString() : '';
-    buildFilters();
+    updatedEl.textContent = data.updatedAt ? 'updated ' + fmtDate(data.updatedAt) : '';
     render();
-  })
-  .catch(() => {
-    listEl.innerHTML = '<p class="empty">could not load state.</p>';
-  });
+  } catch (err) {
+    // Keep showing the last good data on a refresh failure.
+    if (!records.length) listEl.innerHTML = '<p class="empty">could not load notifications.</p>';
+  }
+}
+
+filtersEl.addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-f]');
+  if (!b) return;
+  filter = b.dataset.f;
+  render();
+});
+searchEl.addEventListener('input', () => {
+  query = searchEl.value;
+  render();
+});
+sortEl.addEventListener('change', () => {
+  sort = sortEl.value;
+  render();
+});
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) load();
+});
+
+load();
+setInterval(load, REFRESH_MS);

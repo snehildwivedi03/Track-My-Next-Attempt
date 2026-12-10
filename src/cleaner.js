@@ -45,8 +45,16 @@ function extractDates(text, now) {
   const s = String(text || '');
   if (!s) return [];
   const yearHit = s.match(/\b(20\d{2})\b/);
-  const fallbackYear = yearHit ? Number(yearHit[1]) : (now || new Date()).getUTCFullYear();
+  const ref = now || new Date();
+  const fallbackYear = yearHit ? Number(yearHit[1]) : ref.getUTCFullYear();
   const dates = [];
+
+  // A yearless date >200 days in the past is the upcoming occurrence ("5 Jan" read in December).
+  const build = (year, mon, day, explicit) => {
+    const d = new Date(Date.UTC(year, mon, day));
+    if (!explicit && ref.getTime() - d.getTime() > 200 * 86400000) d.setUTCFullYear(year + 1);
+    return d;
+  };
 
   // "16 May 2026", "16th May", "16 मई", "16-May", "16 May,"
   const dayMonth = /(?<!\d)(\d{1,2})(?:st|nd|rd|th)?\s*[-/.]?\s*([A-Za-z\u0900-\u097F]{2,20})\.?(?:[\s,\-/]+(\d{4}))?/gi;
@@ -56,7 +64,7 @@ function extractDates(text, now) {
     const mon = MONTHS[m[2].toLowerCase()];
     if (mon === undefined || day < 1 || day > 31) continue;
     const year = m[3] ? Number(m[3]) : fallbackYear;
-    dates.push(new Date(Date.UTC(year, mon, day)));
+    dates.push(build(year, mon, day, !!m[3]));
   }
 
   // "September 16, 2026" / "May 16th 2026" (the day must not be part of a year)
@@ -66,7 +74,7 @@ function extractDates(text, now) {
     const day = Number(m[2]);
     if (mon === undefined || day < 1 || day > 31) continue;
     const year = m[3] ? Number(m[3]) : fallbackYear;
-    dates.push(new Date(Date.UTC(year, mon, day)));
+    dates.push(build(year, mon, day, !!m[3]));
   }
 
   // Numeric: DD-MM-YYYY (Indian convention) and ISO YYYY-MM-DD.
@@ -129,6 +137,20 @@ function applicationDeadline(text, now) {
   return found.reduce((a, b) => (b > a ? b : a));
 }
 
+// First day-month in a short label ("Last date 5 Jan"). List pages omit the year,
+// so a yearless date far in the past is read as next year's.
+function dueDate(text, now = new Date()) {
+  const m = String(text || '').match(/(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})\.?(?:,?\s+(20\d{2}))?/);
+  if (!m) return null;
+  const mon = MONTHS[m[2].toLowerCase()];
+  if (mon === undefined) return null;
+  const day = Number(m[1]);
+  const year = m[3] ? Number(m[3]) : now.getUTCFullYear();
+  let d = new Date(Date.UTC(year, mon, day));
+  if (!m[3] && now.getTime() - d.getTime() > 200 * 86400000) d = new Date(Date.UTC(year + 1, mon, day));
+  return isNaN(d) ? null : d;
+}
+
 // True when a readable application deadline has already passed.
 function isApplicationClosed(text, now = new Date()) {
   const dl = applicationDeadline(text, now);
@@ -186,6 +208,9 @@ function isExamOver(text, now = new Date()) {
 // certainly been held -- a safety net for when no exam date is machine-readable.
 const ADMIT_STALE_DAYS = 21;
 
+// Undated, non-admit entries older than this are treated as closed.
+const UNDATED_MAX_DAYS = 60;
+
 // True when the entry has clearly expired: the newest date it references is
 // more than STALE_DAYS in the past. No readable date -> not stale (we never drop
 // on a guess). A future date -> not stale (window still open / exam ahead).
@@ -211,7 +236,7 @@ function cleanState(state, now = new Date()) {
     if (!rec.admitCard && rec.closesOn && hasPassed(rec.closesOn, now)) {
       delete state.records[key];
       removed++;
-      console.log(`  - cleaned record (application window closed): ${rec.exam} :: ${(rec.title || '').slice(0, 50)}`);
+      console.log(`  - cleaned record (application window closed): ${(rec.title || '').slice(0, 60)}`);
       continue;
     }
 
@@ -220,7 +245,7 @@ function cleanState(state, now = new Date()) {
     if (rec.examDate && hasPassed(rec.examDate, now)) {
       delete state.records[key];
       removed++;
-      console.log(`  - cleaned record (exam date passed): ${rec.exam} :: ${(rec.title || '').slice(0, 50)}`);
+      console.log(`  - cleaned record (exam date passed): ${(rec.title || '').slice(0, 60)}`);
       continue;
     }
 
@@ -230,20 +255,32 @@ function cleanState(state, now = new Date()) {
       if (ageDays > ADMIT_STALE_DAYS) {
         delete state.records[key];
         removed++;
-        console.log(`  - cleaned admit card (exam over, ${ageDays}d old): ${rec.exam} :: ${(rec.title || '').slice(0, 50)}`);
+        console.log(`  - cleaned admit card (exam over, ${ageDays}d old): ${(rec.title || '').slice(0, 60)}`);
         continue;
       }
     }
 
-    // 3) The newest date anywhere in the text is well past -> window/exam over.
+    // 3) No deadline or exam date was ever readable and the entry is old: an
+    //    application window never stays open this long, so retire it.
+    if (!rec.admitCard && !rec.closesOn && !rec.examDate && rec.firstSeen) {
+      const ageDays = Math.floor((now.getTime() - new Date(rec.firstSeen).getTime()) / 86400000);
+      if (ageDays > UNDATED_MAX_DAYS) {
+        delete state.records[key];
+        removed++;
+        console.log(`  - cleaned undated record (${ageDays}d old): ${(rec.title || '').slice(0, 60)}`);
+        continue;
+      }
+    }
+
+    // 4) The newest date anywhere in the text is well past -> window/exam over.
     if (isStale(blob, now)) {
       delete state.records[key];
       removed++;
-      console.log(`  - cleaned expired record (window/exam over): ${rec.exam} :: ${(rec.title || '').slice(0, 50)}`);
+      console.log(`  - cleaned expired record (window/exam over): ${(rec.title || '').slice(0, 60)}`);
     }
   }
   if (removed) console.log(`Cleaned ${removed} expired record(s) from state.`);
   return removed;
 }
 
-module.exports = { isStale, newestDate, extractDates, applicationDeadline, isApplicationClosed, examDate, isExamOver, hasPassed, cleanState, STALE_DAYS, ADMIT_STALE_DAYS, MONTHS };
+module.exports = { dueDate, isStale, newestDate, extractDates, applicationDeadline, isApplicationClosed, examDate, isExamOver, hasPassed, cleanState, STALE_DAYS, ADMIT_STALE_DAYS, MONTHS };

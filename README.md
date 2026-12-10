@@ -1,42 +1,45 @@
-# TrackMyNextAttempt — Indian Defence officer-entry notification tracker
+﻿# Track My Next Attempt - government exam and recruitment notification tracker
 
-Lightweight personal tracker. A **GitHub Actions** job runs **twice a day**, checks
-the official recruitment sites, detects new/changed officer-entry notifications,
-works out whether **you** are eligible, and **emails you** — even when the answer is
-NOT ELIGIBLE (so you never miss IMA/AFA "watch" entries). A tiny retro one-page UI
-on **Netlify** shows the current state. No server, no database.
-
-## Profile used for eligibility
-
-- DOB: **03 September 2003**
-- Qualification: **B.Tech CSE**
-- NCC: **No**
-
-Edit these in [`src/config.js`](src/config.js).
+A **GitHub Actions** job runs **twice a day**, collects new government exam and
+recruitment notifications, and **emails one digest** of whatever is new. A small
+one-page site on **Netlify** lists everything that is currently open. No server,
+no database.
 
 ## What it tracks
 
-CDS (IMA/INA/AFA/OTA), CAPF AC, AFCAT (Flying + Ground Duty Tech/Non-Tech),
-Army TGC, Army SSC Tech, Navy SSC IT and other Navy SSC officer entries.
-NDA / Agniveer / TES / GATE / NCC-special are ignored.
+Everything across: Defence, UPSC, SSC, Railways, Banking, PSU & Engineering, Police,
+Teaching, Medical, State Govt and Central Govt. Admit cards are kept for major
+exams only (CDS, NDA, AFCAT, SSC, RRB, IBPS, SBI ...). Results, answer keys,
+syllabus and exam-date posts are ignored.
 
-Every entry is labelled **ELIGIBLE / NOT ELIGIBLE / ELIGIBILITY UNCERTAIN**.
-Age is checked deterministically from the notification's born-between dates.
-Technical branches are only marked ELIGIBLE if CSE/IT is actually listed —
-otherwise UNCERTAIN (never assumed).
+There is no eligibility scoring: every notification is just listed and emailed.
 
-## Nothing is stored permanently
+## How it stays clean
 
-State lives in [`public/data/notifications.json`](public/data/notifications.json).
-Each record is deleted **2 days** after it stops appearing on the official site
-(`PRUNE_DAYS` in `src/config.js`).
+- The same exam seen on several sites or URLs is **one** entry.
+- A newer cycle of an exam (CDS I 2027) retires the older one (CDS II 2026).
+- An entry disappears the day its application deadline or exam date passes.
+- Entries no longer listed anywhere are pruned (see [`src/config.js`](src/config.js)).
+
+## Layout
+
+| File | Role |
+| --- | --- |
+| [`src/config.js`](src/config.js) | feed pages and limits - add a source here |
+| [`src/categories.js`](src/categories.js) | categories, known exams, noise filters |
+| [`src/feeds.js`](src/feeds.js) | fetch, classify, dedupe |
+| [`src/cleaner.js`](src/cleaner.js) | date parsing and expiry rules |
+| [`src/track.js`](src/track.js) | one run: collect, merge, clean, email, save |
+| [`public/`](public) | the site (reads `data/notifications.json`) |
+
+The first run on an empty state records what is already open **without** emailing it.
 
 ## Setup
 
 ### 1. Email secrets (Gmail example)
 
-Create a Gmail **App Password** (Google Account → Security → App passwords), then in
-your GitHub repo: **Settings → Secrets and variables → Actions → New secret**:
+Create a Gmail **App Password**, then in the repo: **Settings > Secrets and variables
+> Actions > New secret**:
 
 | Secret | Value |
 | --- | --- |
@@ -49,22 +52,20 @@ your GitHub repo: **Settings → Secrets and variables → Actions → New secre
 
 ### 2. Enable the workflow
 
-Push this folder as a repo. The schedule in
-[`.github/workflows/track.yml`](.github/workflows/track.yml) runs at 07:00 and
-18:00 IST. Trigger a manual test run from the **Actions** tab (`workflow_dispatch`).
+The schedule in [`.github/workflows/track.yml`](.github/workflows/track.yml) runs at
+10:00 and 22:00 IST. Trigger a manual run from the **Actions** tab.
 
 ### 3. Deploy the UI on Netlify
 
 New site from the repo. Netlify reads [`netlify.toml`](netlify.toml)
-(`publish = "public"`). Done.
+(`publish = "public"`). Each tracker commit redeploys the site.
 
-## Local test (no email sent)
+## Local run (no email sent)
 
 ```powershell
-cd GovNoti
 npm install
-npm run track:dry   # prints the emails it WOULD send
+$env:DRY_RUN='1'; npm run track   # prints the digest it WOULD send
+npm test
 ```
 
-> The official government notification PDF is always the final authority.
-> Verify it before applying.
+> The official notification is always the final authority. Verify it before applying.

@@ -17,7 +17,14 @@
       <span id="updated"></span>
     </span>
   </header>
-  <p class="note">This page is just a status view. verify official pdf before applying.</p>
+  <p class="note">Latest government exam and recruitment notifications. Verify the official notification before applying.</p>
+  <div class="tools">
+    <input id="q" type="search" placeholder="search exams, e.g. SSC, bank, AFCAT" aria-label="Search notifications" />
+    <select id="sort" aria-label="Sort notifications">
+      <option value="new">Newest first</option>
+      <option value="closing">Closing soon</option>
+    </select>
+  </div>
   <div id="filters" class="filters"></div>
   <div id="list" class="list">loading&hellip;</div>
 </main>

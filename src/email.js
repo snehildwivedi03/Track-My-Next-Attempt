@@ -1,6 +1,7 @@
 'use strict';
 
 const nodemailer = require('nodemailer');
+const { CATEGORIES } = require('./categories');
 
 function makeTransport() {
   const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS } = process.env;
@@ -15,78 +16,62 @@ function makeTransport() {
   });
 }
 
-function buildEmail(r) {
-  const heading = r.admitCard ? 'ADMIT CARD' : r.status;
-  const subject = `[${heading}] ${r.force} ${r.exam} - ${r.subCode}${r.year ? ' ' + r.year : ''}`;
-  const line = (k, v) => `${k.padEnd(22)}: ${v || 'N/A'}`;
-  const body = [
-    line('Entry / Exam', `${r.exam} (${r.subCode})`),
-    line('Force', r.force),
-    line('Course / Title', r.title),
-    line('Eligibility', r.status),
-    line('Reason', r.reason),
-    line('Age / DOB requirement', r.fields.ageRequirement),
-    line('Qualification', r.fields.qualification),
-    line('Application start', r.fields.appStart),
-    line('Application deadline', r.fields.appEnd),
-    line('Exam date', r.fields.examDate),
-    line('SSB/AFSB / Selection', r.fields.selection),
-    line('Commission type', r.fields.commission),
-    line('Vacancies', r.fields.vacancies),
-    line('Notification link', r.url),
-    line('Application link', r.appUrl || r.source),
-    '',
-    '>> Verify the official notification before applying. The PDF is the final authority.',
-  ].join('\n');
-  return { subject, body };
+const escHtml = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+const fmt = (iso) => new Date(iso).toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' });
+
+function detailLine(it) {
+  const bits = [];
+  if (it.admitCard) bits.push('Admit card');
+  if (it.posts) bits.push(`${it.posts.toLocaleString('en-IN')} posts`);
+  if (it.closesOn) bits.push(`last date ${fmt(it.closesOn)}`);
+  return bits.join(' | ');
 }
 
-async function sendResult(r) {
-  const { subject, body } = buildEmail(r);
-  await deliver(subject, body);
+// One email per run, grouped by category, so a burst of new notices is one message.
+function buildDigest(items, siteUrl) {
+  const groups = CATEGORIES.map((c) => ({ ...c, items: items.filter((i) => i.category === c.id) })).filter((g) => g.items.length);
+  const summary = groups.map((g) => `${g.label} ${g.items.length}`).join(', ');
+  const subject = `${items.length} new govt notification${items.length === 1 ? '' : 's'}: ${summary}`.slice(0, 150);
+
+  const text = [];
+  const html = [];
+  for (const g of groups) {
+    text.push(`== ${g.label} ==`);
+    html.push(`<h3 style="margin:16px 0 4px">${escHtml(g.label)}</h3><ul style="padding-left:18px;margin:0">`);
+    for (const it of g.items) {
+      const d = detailLine(it);
+      text.push(`* ${it.title}${d ? ` (${d})` : ''}`, `  ${it.url}`);
+      html.push(`<li style="margin:4px 0"><a href="${escHtml(it.url)}">${escHtml(it.title)}</a>${d ? ` <small>(${escHtml(d)})</small>` : ''}</li>`);
+    }
+    text.push('');
+    html.push('</ul>');
+  }
+  const foot = 'Verify the official notification before applying.';
+  text.push(foot);
+  if (siteUrl) text.push(siteUrl);
+  html.push(`<p style="color:#555;margin-top:16px">${foot}</p>`);
+
+  return { subject, text: text.join('\n'), html: html.join('') };
 }
 
-// Third-party-only alert: visibly marked as unconfirmed, no full eligibility
-// scoring, and a clear "verify on the official site" caveat.
-function buildProvisionalEmail(r) {
-  const tag = /admit\s*card/i.test(r.status || '') || /admit\s*card/i.test(r.exam || '') ? 'ADMIT CARD' : 'UNCONFIRMED';
-  const subject = `[${tag}] ${r.force} ${r.exam}${r.year ? ' ' + r.year : ''} - seen on ${r.sourceSite}`;
-  const line = (k, v) => `${k.padEnd(22)}: ${v || 'N/A'}`;
-  const body = [
-    line('Entry / Exam', r.exam),
-    line('Force', r.force),
-    line('Listing title', r.title),
-    line('Seen on', r.sourceSite),
-    line('Posted date (raw)', r.rawDate),
-    line('Preliminary note', r.status),
-    line('Reason', r.reason),
-    line('Listing link', r.url),
-    '',
-    `>> Seen on ${r.sourceSite}, not yet confirmed on the official ${r.force} site.`,
-    '   Verify before relying on this. This is a third-party heads-up only, not',
-    '   an official notification and it has NOT been eligibility-scored.',
-  ].join('\n');
-  return { subject, body };
-}
-
-async function sendProvisional(r) {
-  const { subject, body } = buildProvisionalEmail(r);
-  await deliver(subject, body);
-}
-
-async function deliver(subject, body) {
+async function deliver({ subject, text, html }) {
   if (process.env.DRY_RUN) {
-    console.log('--- DRY RUN EMAIL ---\n' + subject + '\n' + body + '\n');
+    console.log('--- DRY RUN EMAIL ---\n' + subject + '\n' + text + '\n');
     return;
   }
-  const transport = makeTransport();
-  await transport.sendMail({
+  await makeTransport().sendMail({
     from: process.env.MAIL_FROM || process.env.SMTP_USER,
     to: process.env.MAIL_TO || 'snehildwivedi03@gmail.com',
     subject,
-    text: body,
+    text,
+    html,
   });
   console.log('Emailed:', subject);
 }
 
-module.exports = { sendResult, buildEmail, sendProvisional, buildProvisionalEmail };
+async function sendDigest(items) {
+  await deliver(buildDigest(items, process.env.SITE_URL));
+}
+
+module.exports = { buildDigest, sendDigest };

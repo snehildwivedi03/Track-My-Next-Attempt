@@ -2,15 +2,16 @@
 
 const fs = require('fs');
 const path = require('path');
-const { PRUNE_DAYS, PROVISIONAL_PRUNE_DAYS, EMAILED_PRUNE_DAYS } = require('./config');
+const { PRUNE_DAYS_DATED, PRUNE_DAYS_UNDATED } = require('./config');
 
 const FILE = path.join(__dirname, '..', 'public', 'data', 'notifications.json');
 
 function load() {
   try {
-    const raw = fs.readFileSync(FILE, 'utf8');
-    const data = JSON.parse(raw);
+    const data = JSON.parse(fs.readFileSync(FILE, 'utf8'));
     if (!data.records) data.records = {};
+    // Records from the old eligibility-based tracker have no category; drop them.
+    for (const [k, r] of Object.entries(data.records)) if (!r.category) delete data.records[k];
     return data;
   } catch {
     return { updatedAt: null, records: {} };
@@ -23,64 +24,18 @@ function save(data) {
   fs.writeFileSync(FILE, JSON.stringify(data, null, 2));
 }
 
-// Delete records not seen in the last PRUNE_DAYS days -> nothing kept permanently.
-// Provisional (third-party-only) records use the shorter PROVISIONAL_PRUNE_DAYS.
-function prune(data) {
-  const now = Date.now();
-  const cutoff = now - PRUNE_DAYS * 86400000;
-  const provCutoff = now - PROVISIONAL_PRUNE_DAYS * 86400000;
-  const emailedCutoff = now - EMAILED_PRUNE_DAYS * 86400000;
+// Drop records whose listing has disappeared from every feed for too long.
+function prune(data, now = new Date()) {
   let removed = 0;
   for (const [key, rec] of Object.entries(data.records)) {
-    // Keep what we alerted on for a long window; unemailed provisional noise
-    // gets the short window; everything else the normal one.
-    const limit = rec.emailed ? emailedCutoff : rec.provisional ? provCutoff : cutoff;
-    if (!rec.lastSeen || new Date(rec.lastSeen).getTime() < limit) {
+    const days = rec.closesOn || rec.examDate ? PRUNE_DAYS_DATED : PRUNE_DAYS_UNDATED;
+    if (!rec.lastSeen || new Date(rec.lastSeen).getTime() < now.getTime() - days * 86400000) {
       delete data.records[key];
       removed++;
     }
   }
-  if (removed) console.log(`Pruned ${removed} record(s) past their retention window.`);
+  if (removed) console.log(`Pruned ${removed} record(s) no longer listed.`);
   return data;
 }
 
-// Stable key for a third-party provisional entry (deduped by exam, not URL).
-// `kind` separates an admit-card alert from a notification alert for the same
-// exam so both can be tracked and emailed independently.
-function provisionalKey(force, exam, kind) {
-  const base = `provisional::${force}::${exam}`;
-  return kind === 'admit' ? `${base}::admit` : base;
-}
-
-// True if the exam is already tracked from a confirmed (official) fetch.
-function hasConfirmedExam(data, force, exam) {
-  return Object.values(data.records).some(
-    (r) => !r.provisional && r.force === force && r.exam === exam
-  );
-}
-
-// Flip any provisional record for this exam to confirmed once the official
-// fetcher corroborates it. Returns true if something was upgraded.
-function upgradeProvisional(data, force, exam, nowIso) {
-  const stamp = nowIso || new Date().toISOString();
-  let upgraded = false;
-  for (const rec of Object.values(data.records)) {
-    if (rec.provisional && rec.force === force && rec.exam === exam) {
-      rec.provisional = false;
-      rec.upgradedAt = stamp;
-      rec.lastSeen = stamp;
-      upgraded = true;
-    }
-  }
-  return upgraded;
-}
-
-module.exports = {
-  load,
-  save,
-  prune,
-  FILE,
-  provisionalKey,
-  hasConfirmedExam,
-  upgradeProvisional,
-};
+module.exports = { load, save, prune, FILE };
