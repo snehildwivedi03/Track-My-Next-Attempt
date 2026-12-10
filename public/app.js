@@ -35,7 +35,7 @@ const FORCE_LOGO = [
 let records = [];
 let filter = 'ALL';
 let query = '';
-let sort = 'new';
+let sort = 'major';
 
 const DAY = 86400000;
 const utcDay = (d) => Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate());
@@ -91,9 +91,13 @@ function visible() {
     .filter((r) => !q || `${r.title} ${(CAT[r.category] || {}).label || ''} ${r.exam || ''}`.toLowerCase().includes(q));
 
   const first = (a, b) => new Date(b.firstSeen) - new Date(a.firstSeen);
+  const closing = (r) => (r.closesOn && !r.admitCard ? dayOf(r.closesOn) : Infinity);
+  if (sort === 'major') {
+    // Named exams (CDS, AFCAT, SSC, RRB, IBPS ...) lead; within each group, soonest deadline first.
+    return rows.sort((a, b) => !!b.exam - !!a.exam || closing(a) - closing(b) || first(a, b));
+  }
   if (sort === 'closing') {
-    const key = (r) => (r.closesOn && !r.admitCard ? dayOf(r.closesOn) : Infinity);
-    return rows.sort((a, b) => (key(a) === key(b) ? first(a, b) : key(a) - key(b)));
+    return rows.sort((a, b) => (closing(a) === closing(b) ? first(a, b) : closing(a) - closing(b)));
   }
   return rows.sort(first);
 }

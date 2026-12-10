@@ -55,11 +55,11 @@ function categorize(title, label) {
 // titles, so these collapse into one entry. `ed` marks exams held more than once
 // a year (edition 1 / 2). Order matters: specific patterns before general ones.
 const EXAMS = [
-  { id: 'CDS', re: /\bcds\b|combined\s*defence\s*services/i, ed: true },
-  { id: 'NDA', re: /\bnda\b(?:\s*(?:&|and)\s*na\b)?|national\s*defence\s*academy/i, ed: true },
-  { id: 'AFCAT', re: /afcat/i, ed: true },
-  { id: 'Army TGC', re: /\btgc\b|technical\s*graduate\s*course/i },
-  { id: 'CAPF AC', re: /\bcapf\b|central\s*armed\s*police\s*forces/i },
+  { id: 'CDS', re: /\bcds\b|combined\s*defence\s*services/i, ed: true, cat: 'defence' },
+  { id: 'NDA', re: /\bnda\b(?:\s*(?:&|and)\s*na\b)?|national\s*defence\s*academy/i, ed: true, cat: 'defence' },
+  { id: 'AFCAT', re: /afcat/i, ed: true, cat: 'defence' },
+  { id: 'Army TGC', re: /\btgc\b|technical\s*graduate\s*course/i, cat: 'defence' },
+  { id: 'CAPF AC', re: /\bcapf\b|central\s*armed\s*police\s*forces/i, cat: 'defence' },
   { id: 'UPSC CSE', re: /civil\s*services\s*(?:\(?prelims|exam|20)|\bupsc\s*cse\b/i },
   { id: 'UPSC ESE', re: /engineering\s*services\s*(?:exam|20)|\bupsc\s*ese\b/i },
   { id: 'SSC CGL', re: /\bcgl\b/i },

@@ -95,6 +95,7 @@ const pass = (m) => console.log('PASS:', m);
   assert.strictEqual(by(/AFCAT/)[0].closesOn.slice(0, 10), '2026-12-11');
   assert.strictEqual(by(/AFCAT/)[0].posts, 284);
   assert.strictEqual(by(/CDS I 2027/).length, 1, 'newest CDS cycle kept');
+  assert.strictEqual(by(/CDS I 2027/)[0].category, 'defence', 'CDS is filed under Defence, not UPSC');
   assert.strictEqual(by(/CDS II 2026/).length, 0, 'older CDS cycle superseded');
   assert.strictEqual(by(/SBI PO/).length, 0, 'closed application (3 Dec) dropped');
   assert.strictEqual(by(/Specialist Officer/).length, 1);

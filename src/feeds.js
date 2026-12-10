@@ -94,7 +94,7 @@ function toItem(raw, feed, now) {
     site: feed.site,
     title,
     url: raw.url,
-    category: categorize(`${title} ${raw.fullTitle}`, raw.label),
+    category: exam && exam.cat ? exam.cat : categorize(`${title} ${raw.fullTitle}`, raw.label),
     admitCard: admit,
     posts: raw.posts,
     closesOn: raw.due ? raw.due.toISOString() : null,
