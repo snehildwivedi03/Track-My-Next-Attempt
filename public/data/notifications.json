@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:01:11.450Z",
+  "updatedAt": "2027-01-01T13:05:36.574Z",
   "records": {
     "url|https://govtjobsalert.in/drdo-arde-pune-apprentice-recruitment-2026": {
       "title": "DRDO ARDE Pune Apprentice Recruitment 2026",
@@ -12,26 +12,10 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z",
       "quals": [
         "diploma",
         "graduate"
-      ]
-    },
-    "url|https://govtjobsalert.in/tmc-multiskilled-ward-boy-ayah-recruitment-2026": {
-      "title": "TMC Multiskilled Ward Boy & Multiskilled Ayah 2026",
-      "url": "https://govtjobsalert.in/tmc-multiskilled-ward-boy-ayah-recruitment-2026/",
-      "category": "central",
-      "admitCard": false,
-      "posts": 30,
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-13T06:32:15.142Z",
-      "quals": [
-        "10th"
       ]
     },
     "url|https://govtjobsalert.in/keltron-engineer-trainee-officer-recruitment-2027": {
@@ -49,56 +33,6 @@
       "quals": [
         "graduate",
         "pg"
-      ]
-    },
-    "url|https://govtjobsalert.in/biada-recruitment-2026-area-officer-manager": {
-      "title": "BIADA Area Officer & Manager Recruitment 2026",
-      "url": "https://govtjobsalert.in/biada-recruitment-2026-area-officer-manager/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 92,
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-13T06:32:15.142Z",
-      "quals": [
-        "graduate"
-      ]
-    },
-    "url|https://govtjobsalert.in/cdpo-nagam-budgam-anganwadi-worker-helper-recruitment-2026": {
-      "title": "CDPO Nagam Anganwadi Worker & Helper Recruitment 2026",
-      "url": "https://govtjobsalert.in/cdpo-nagam-budgam-anganwadi-worker-helper-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-12T08:19:29.401Z",
-      "quals": [
-        "10th",
-        "12th"
-      ]
-    },
-    "url|https://govtjobsalert.in/cdpo-bk-pora-budgam-anganwadi-recruitment-2026": {
-      "title": "CDPO B.K. Pora Anganwadi Sangini & Sahayika 2026",
-      "url": "https://govtjobsalert.in/cdpo-bk-pora-budgam-anganwadi-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 6,
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-12T08:19:29.401Z",
-      "quals": [
-        "10th",
-        "12th"
       ]
     },
     "url|https://govtjobsalert.in/iocl-mathura-refinery-apprentice-recruitment-2026-27": {
@@ -167,22 +101,6 @@
         "pg"
       ]
     },
-    "url|https://govtjobsalert.in/gmc-doda-professor-associate-professor-recruitment-2026": {
-      "title": "GMC Doda Professor & Associate Professor 2026",
-      "url": "https://govtjobsalert.in/gmc-doda-professor-associate-professor-recruitment-2026/",
-      "category": "teaching",
-      "admitCard": false,
-      "posts": 40,
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-12T08:19:29.401Z",
-      "quals": [
-        "pg"
-      ]
-    },
     "url|https://govtjobsalert.in/csir-clri-project-associate-recruitment-2026": {
       "title": "CSIR-CLRI Project Associate-I & More",
       "url": "https://govtjobsalert.in/csir-clri-project-associate-recruitment-2026/",
@@ -207,22 +125,6 @@
       "admitCard": false,
       "posts": 871,
       "closesOn": "2027-02-01T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-11T08:08:32.321Z",
-      "quals": [
-        "graduate"
-      ]
-    },
-    "url|https://govtjobsalert.in/nccs-category-i-intern-recruitment-2026": {
-      "title": "NCCS Category I Intern Recruitment 2026",
-      "url": "https://govtjobsalert.in/nccs-category-i-intern-recruitment-2026/",
-      "category": "central",
-      "admitCard": false,
-      "posts": 5,
-      "closesOn": "2026-12-31T00:00:00.000Z",
       "examDate": null,
       "exam": null,
       "origin": "govtjobsalert",
@@ -342,25 +244,9 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z",
       "quals": [
         "graduate"
-      ]
-    },
-    "url|https://govtjobsalert.in/imu-mumbai-port-campus-faculty-recruitment-2026": {
-      "title": "IMU Faculty, Workshop Instructor & Gym Instructor 2026",
-      "url": "https://govtjobsalert.in/imu-mumbai-port-campus-faculty-recruitment-2026/",
-      "category": "teaching",
-      "admitCard": false,
-      "posts": 14,
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-11T08:08:32.321Z",
-      "quals": [
-        "diploma"
       ]
     },
     "SSC Stenographer|2026||notice": {
@@ -374,26 +260,9 @@
       "exam": "SSC Stenographer",
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z",
       "quals": [
         "12th"
-      ]
-    },
-    "url|https://govtjobsalert.in/ballia-yoga-trainer-recruitment-2026": {
-      "title": "Ballia Yoga Trainer Recruitment 2026",
-      "url": "https://govtjobsalert.in/ballia-yoga-trainer-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 26,
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-10T06:21:01.145Z",
-      "quals": [
-        "12th",
-        "diploma"
       ]
     },
     "url|https://govtjobsalert.in/sikkim-psc-assistant-engineer-agriculture-recruitment-2027": {
@@ -468,23 +337,10 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z",
       "quals": [
         "graduate"
       ]
-    },
-    "url|https://govtjobsalert.in/rrc-ncr-scouts-guides-quota-recruitment-2026": {
-      "title": "RRC NCR Scouts & Guides Quota Recruitment 2026-27",
-      "url": "https://govtjobsalert.in/rrc-ncr-scouts-guides-quota-recruitment-2026/",
-      "category": "railway",
-      "admitCard": false,
-      "posts": 8,
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
     },
     "url|https://govtjobsalert.in/rrc-eastern-railway-sports-quota-recruitment-2026-27": {
       "title": "RRC Eastern Railway Sports Quota Recruitment 2026-27",
@@ -497,7 +353,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "IBPS PO|2026||notice": {
       "title": "IBPS PO Revised Vacancy 2026 Out For 8302 Posts @ibps.in, Check Category Wise Breakdown, Download Notice PDF",
@@ -510,7 +366,7 @@
       "exam": "IBPS PO",
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z",
       "quals": [
         "graduate"
       ]
@@ -526,7 +382,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z",
       "quals": [
         "graduate"
       ]
@@ -542,7 +398,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z",
       "quals": [
         "graduate"
       ]
@@ -571,7 +427,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z",
       "quals": [
         "pg"
       ]
@@ -587,7 +443,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z",
       "quals": [
         "pg",
         "graduate"
@@ -668,19 +524,6 @@
         "pg"
       ]
     },
-    "url|https://govtjobsalert.in/hpsebl-apprentice-recruitment-2026": {
-      "title": "HPSEBL Apprentice Recruitment 2026",
-      "url": "https://govtjobsalert.in/hpsebl-apprentice-recruitment-2026/",
-      "category": "psu",
-      "admitCard": false,
-      "posts": 110,
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-10T06:21:01.145Z"
-    },
     "url|https://govtjobsalert.in/cihts-non-teaching-recruitment-2026": {
       "title": "CIHTS LDC, UDC, Staff Car Driver & More",
       "url": "https://govtjobsalert.in/cihts-non-teaching-recruitment-2026/",
@@ -695,7 +538,7 @@
       "lastSeen": "2026-12-10T06:21:01.145Z"
     },
     "RRB Group D|2026||notice": {
-      "title": "RRB Group D Short Notice 2026-27 Out, Notification PDF (CEN 10/2026), 35600 Level 1 Vacancy, Dates",
+      "title": "RRB Group D Notification 2026-27 Out, Short Notice PDF (CEN 10/2026), 35600 Vacancy, Exam Dates",
       "url": "https://testbook.com/news/rrb-group-d-short-notice-2026-27-out/",
       "category": "railway",
       "admitCard": false,
@@ -705,7 +548,7 @@
       "exam": "RRB Group D",
       "origin": "testbook",
       "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z",
       "quals": [
         "10th",
         "iti"
@@ -728,23 +571,6 @@
         "diploma"
       ]
     },
-    "RRB Technician|2026||admit": {
-      "title": "RRB Technician Admit Card 2026 Out, Grade 3, 1 Hall Ticket Download Link Active at rrb.digialm.com",
-      "url": "https://testbook.com/news/rrb-technician-admit-card-2026-link-active/",
-      "category": "railway",
-      "admitCard": true,
-      "posts": null,
-      "closesOn": null,
-      "examDate": null,
-      "exam": "RRB Technician",
-      "origin": "testbook",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-27T20:51:05.098Z",
-      "quals": [
-        "iti",
-        "diploma"
-      ]
-    },
     "RPF|2026||notice": {
       "title": "RPF New Vacancy 2026, 8000 पदों पर होगी कांस्टेबल एवं SI भर्ती, नोटिफिकेशन",
       "url": "https://testbook.com/news/rpf-new-vacancy-2026/",
@@ -761,101 +587,6 @@
         "10th",
         "graduate"
       ]
-    },
-    "RRB Paramedical|2026||admit": {
-      "title": "RRB Paramedical Admit Card 2026 Out, CEN 05/2026 Hall Ticket Download Link Active",
-      "url": "https://testbook.com/news/rrb-paramedical-admit-card-2026-out-cen-05-2026/",
-      "category": "railway",
-      "admitCard": true,
-      "posts": null,
-      "closesOn": null,
-      "examDate": null,
-      "exam": "RRB Paramedical",
-      "origin": "testbook",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z",
-      "quals": [
-        "graduate"
-      ]
-    },
-    "RRB JE|2026||admit": {
-      "title": "RRB JE Admit Card 2026 Out @rrb.digialm.com, Download CBT 1 (CEN 04/2026) Hall Ticket PDF",
-      "url": "https://testbook.com/news/rrb-je-admit-card-2026-out-hall-ticket-download-link-active/",
-      "category": "railway",
-      "admitCard": true,
-      "posts": null,
-      "closesOn": null,
-      "examDate": null,
-      "exam": "RRB JE",
-      "origin": "testbook",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-18T20:40:49.990Z",
-      "quals": [
-        "diploma",
-        "graduate"
-      ]
-    },
-    "IBPS PO|2026||admit": {
-      "title": "IBPS PO Interview Admit Card 2026 Out, Call Letter Direct Link Active at ibps.in",
-      "url": "https://testbook.com/news/ibps-po-2026-interview-admit-card/",
-      "category": "banking",
-      "admitCard": true,
-      "posts": null,
-      "closesOn": null,
-      "examDate": null,
-      "exam": "IBPS PO",
-      "origin": "testbook",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z",
-      "quals": [
-        "graduate"
-      ]
-    },
-    "SBI PO|2026||admit": {
-      "title": "SBI PO Interview Admit Card 2026 Out @sbi.bank.in, Exam Date, Call Letter Link Active",
-      "url": "https://testbook.com/news/sbi-po-interview-admit-card-2026-out/",
-      "category": "banking",
-      "admitCard": true,
-      "posts": null,
-      "closesOn": null,
-      "examDate": null,
-      "exam": "SBI PO",
-      "origin": "testbook",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z",
-      "quals": [
-        "graduate"
-      ]
-    },
-    "SBI Clerk|2026||admit": {
-      "title": "SBI Clerk Mains Admit Card 2026 Out @sbi.bank.in, Download Phase II Call Letter PDF",
-      "url": "https://testbook.com/news/sbi-clerk-mains-admit-card-2026-out/",
-      "category": "banking",
-      "admitCard": true,
-      "posts": null,
-      "closesOn": null,
-      "examDate": null,
-      "exam": "SBI Clerk",
-      "origin": "testbook",
-      "firstSeen": "2026-12-10T05:06:09.946Z",
-      "lastSeen": "2026-12-23T21:25:53.182Z",
-      "quals": [
-        "graduate"
-      ]
-    },
-    "url|https://govtjobsalert.in/sihfw-rajasthan-midwifery-educator-npm-recruitment-2026": {
-      "title": "SIHFW Rajasthan Recruitment 2026",
-      "url": "https://govtjobsalert.in/sihfw-rajasthan-midwifery-educator-npm-recruitment-2026/",
-      "category": "medical",
-      "admitCard": false,
-      "posts": 252,
-      "quals": [],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-10T20:01:53.794Z",
-      "lastSeen": "2026-12-14T06:36:26.088Z"
     },
     "url|https://govtjobsalert.in/dhanamanjuri-university-professor-recruitment-2026": {
       "title": "Dhanamanjuri University Professor Recruitment 2026",
@@ -889,23 +620,6 @@
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-10T20:01:53.794Z",
       "lastSeen": "2026-12-14T06:36:26.088Z"
-    },
-    "url|https://govtjobsalert.in/drdo-chess-hyderabad-apprentice-recruitment-2026": {
-      "title": "DRDO CHESS Hyderabad Apprentice Recruitment 2026",
-      "url": "https://govtjobsalert.in/drdo-chess-hyderabad-apprentice-recruitment-2026/",
-      "category": "defence",
-      "admitCard": false,
-      "posts": 25,
-      "quals": [
-        "diploma",
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-10T20:01:53.794Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
     },
     "url|https://govtjobsalert.in/merb-assistant-professor-khasi-garo-recruitment-2026": {
       "title": "MERB Assistant Professor Lecturer in Khasi & Garo 2026",
@@ -956,23 +670,6 @@
       "firstSeen": "2026-12-10T20:01:53.794Z",
       "lastSeen": "2026-12-14T06:36:26.088Z"
     },
-    "url|https://govtjobsalert.in/icar-iari-srf-project-field-assistant-recruitment-2026": {
-      "title": "ICAR-IARI Senior Research Fellow & More",
-      "url": "https://govtjobsalert.in/icar-iari-srf-project-field-assistant-recruitment-2026/",
-      "category": "central",
-      "admitCard": false,
-      "posts": 7,
-      "quals": [
-        "graduate",
-        "pg"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-10T20:01:53.794Z",
-      "lastSeen": "2026-12-14T06:36:26.088Z"
-    },
     "url|https://govtjobsalert.in/up-police-constable-recruitment-2026-2": {
       "title": "UP Police Civil & Special Security Force Constable 2026",
       "url": "https://govtjobsalert.in/up-police-constable-recruitment-2026-2/",
@@ -983,23 +680,6 @@
         "12th"
       ],
       "closesOn": "2027-01-10T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-10T20:01:53.794Z",
-      "lastSeen": "2026-12-14T06:36:26.088Z"
-    },
-    "url|https://govtjobsalert.in/hngu-non-teaching-recruitment-2026": {
-      "title": "HNGU Chief Account Officer, Placement Officer & More",
-      "url": "https://govtjobsalert.in/hngu-non-teaching-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 8,
-      "quals": [
-        "graduate",
-        "pg"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
       "examDate": null,
       "exam": null,
       "origin": "govtjobsalert",
@@ -1085,7 +765,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-11T21:16:28.324Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/cdpo-chadoora-anganwadi-recruitment-2026": {
       "title": "CDPO Chadoora Anganwadi Sangini & Sahayika 2026",
@@ -1167,7 +847,7 @@
       "exam": "RRB NTPC",
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-11T21:16:28.324Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/civil-court-ramgarh-peon-sweeper-recruitment-2026": {
       "title": "Civil Court Ramgarh Peon, Orderly & Sweeper 2026",
@@ -1228,22 +908,6 @@
         "graduate"
       ],
       "closesOn": "2027-01-10T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-12T19:58:21.308Z",
-      "lastSeen": "2026-12-16T07:44:18.542Z"
-    },
-    "url|https://govtjobsalert.in/sainik-bank-satara-junior-officer-recruitment-2026": {
-      "title": "Sainik Bank Satara Junior Officer Recruitment 2026",
-      "url": "https://govtjobsalert.in/sainik-bank-satara-junior-officer-recruitment-2026/",
-      "category": "banking",
-      "admitCard": false,
-      "posts": 43,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
       "examDate": null,
       "exam": null,
       "origin": "govtjobsalert",
@@ -1365,22 +1029,6 @@
       "firstSeen": "2026-12-13T19:25:00.649Z",
       "lastSeen": "2026-12-16T07:44:18.542Z"
     },
-    "url|https://govtjobsalert.in/uhf-nauni-project-staff-recruitment-2026": {
-      "title": "Dr YSP UHF Nauni Project Consultant & More",
-      "url": "https://govtjobsalert.in/uhf-nauni-project-staff-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 9,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-13T19:25:00.649Z",
-      "lastSeen": "2026-12-16T23:09:26.798Z"
-    },
     "url|https://govtjobsalert.in/drdo-arde-pune-iti-apprentice-recruitment-2026": {
       "title": "DRDO ARDE Pune ITI Apprentice Recruitment 2026",
       "url": "https://govtjobsalert.in/drdo-arde-pune-iti-apprentice-recruitment-2026/",
@@ -1395,23 +1043,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-14T06:36:26.088Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
-    },
-    "url|https://govtjobsalert.in/upreat-lucknow-law-clerk-research-assistant-recruitment-2026": {
-      "title": "UPREAT Law Clerk Recruitment 2026",
-      "url": "https://govtjobsalert.in/upreat-lucknow-law-clerk-research-assistant-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": null,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-14T21:26:28.198Z",
-      "lastSeen": "2026-12-16T23:09:26.798Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/bsf-deputy-commandant-pilot-recruitment-2026": {
       "title": "BSF Deputy Commandant (Pilot) Recruitment 2026",
@@ -1427,7 +1059,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-14T21:26:28.198Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/goa-ssc-recruitment-2026-676-group-c-posts": {
       "title": "Goa SSC Multi Tasking Staff & More 2026",
@@ -1527,22 +1159,6 @@
       "firstSeen": "2026-12-14T21:26:28.198Z",
       "lastSeen": "2026-12-21T23:10:03.626Z"
     },
-    "url|https://govtjobsalert.in/echs-joshimath-recruitment-2026": {
-      "title": "ECHS Joshimath OIC, Medical Specialist & More",
-      "url": "https://govtjobsalert.in/echs-joshimath-recruitment-2026/",
-      "category": "medical",
-      "admitCard": false,
-      "posts": 33,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-14T21:26:28.198Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
-    },
     "url|https://govtjobsalert.in/margherita-gaon-pradhan-recruitment-2026": {
       "title": "Margherita Gaon Pradhan Recruitment 2026",
       "url": "https://govtjobsalert.in/margherita-gaon-pradhan-recruitment-2026/",
@@ -1621,7 +1237,7 @@
       "exam": "RRB NTPC UG",
       "origin": "testbook",
       "firstSeen": "2026-12-14T21:26:28.198Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "RRB NTPC|2026||notice": {
       "title": "RRB NTPC Notification 2026-27 PDF Out, 3548 Graduate Vacancy, Exam Dates (CEN 06/2026)",
@@ -1753,23 +1369,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-15T12:54:04.141Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
-    },
-    "url|https://govtjobsalert.in/nacsa-mpeda-young-professional-recruitment-2026": {
-      "title": "NaCSA MPEDA Young Professional-I Recruitment 2026",
-      "url": "https://govtjobsalert.in/nacsa-mpeda-young-professional-recruitment-2026/",
-      "category": "central",
-      "admitCard": false,
-      "posts": 7,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-15T12:54:04.141Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/rcf-recruitment-2026-crane-operator-nurse-boiler-operator": {
       "title": "RCF Equipment Attendant, Nurse, X-Ray Technician & More",
@@ -1788,38 +1388,6 @@
       "firstSeen": "2026-12-15T12:54:04.141Z",
       "lastSeen": "2026-12-21T23:10:03.626Z"
     },
-    "url|https://govtjobsalert.in/iisc-bangalore-odaa-recruitment-2026": {
-      "title": "IISc Bangalore ODAA Recruitment 2026",
-      "url": "https://govtjobsalert.in/iisc-bangalore-odaa-recruitment-2026/",
-      "category": "central",
-      "admitCard": false,
-      "posts": null,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-15T12:54:04.141Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/bank-of-maharashtra-generalist-officer-recruitment-2026": {
-      "title": "Bank of Maharashtra Generalist Officer Recruitment 2026",
-      "url": "https://govtjobsalert.in/bank-of-maharashtra-generalist-officer-recruitment-2026/",
-      "category": "banking",
-      "admitCard": false,
-      "posts": 500,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-15T12:54:04.141Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
-    },
     "url|https://govtjobsalert.in/csir-cbri-technician-recruitment-2026": {
       "title": "CSIR CBRI Technician COPA, Draughtsman, Mason & More",
       "url": "https://govtjobsalert.in/csir-cbri-technician-recruitment-2026/",
@@ -1835,54 +1403,6 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-15T12:54:04.141Z",
-      "lastSeen": "2026-12-16T23:09:26.798Z"
-    },
-    "url|https://govtjobsalert.in/bharuch-collector-office-public-prosecutor-recruitment-2026": {
-      "title": "Bharuch Public Prosecutor Additional & More",
-      "url": "https://govtjobsalert.in/bharuch-collector-office-public-prosecutor-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 10,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-15T12:54:04.141Z",
-      "lastSeen": "2026-12-16T23:09:26.798Z"
-    },
-    "url|https://govtjobsalert.in/deoni-taluka-kotwal-recruitment-2026": {
-      "title": "Deoni Taluka Kotwal Mahsul Sevak Recruitment 2026",
-      "url": "https://govtjobsalert.in/deoni-taluka-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 7,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T00:38:53.869Z",
-      "lastSeen": "2026-12-16T23:09:26.798Z"
-    },
-    "url|https://govtjobsalert.in/chakur-taluka-kotwal-recruitment-2026": {
-      "title": "Chakur Taluka Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/chakur-taluka-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T00:38:53.869Z",
       "lastSeen": "2026-12-16T23:09:26.798Z"
     },
     "url|https://govtjobsalert.in/mca-nclt-member-recruitment-2026": {
@@ -1931,56 +1451,6 @@
       "firstSeen": "2026-12-16T00:38:53.869Z",
       "lastSeen": "2026-12-17T20:40:30.650Z"
     },
-    "url|https://govtjobsalert.in/mpkv-rahuri-recruitment-2026": {
-      "title": "MPKV Rahuri Senior Clerk, Junior Clerk & More",
-      "url": "https://govtjobsalert.in/mpkv-rahuri-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "10th",
-        "diploma"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T00:38:53.869Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/janpad-panchayat-katekalyan-rozgar-sahayak-recruitment-2026": {
-      "title": "Janpad Panchayat Katekalyan Recruitment 2026",
-      "url": "https://govtjobsalert.in/janpad-panchayat-katekalyan-rozgar-sahayak-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 12,
-      "quals": [
-        "10th",
-        "12th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T00:38:53.869Z",
-      "lastSeen": "2026-12-16T23:09:26.798Z"
-    },
-    "url|https://govtjobsalert.in/mancherial-collectorate-pwbd-backlog-recruitment-2026": {
-      "title": "Mancherial District Collectorate Recruitment 2026",
-      "url": "https://govtjobsalert.in/mancherial-collectorate-pwbd-backlog-recruitment-2026/",
-      "category": "medical",
-      "admitCard": false,
-      "posts": 16,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T00:38:53.869Z",
-      "lastSeen": "2026-12-16T23:09:26.798Z"
-    },
     "url|https://govtjobsalert.in/esis-hospital-solapur-recruitment-2026": {
       "title": "ESIS Hospital Solapur UGMO Medical Officer & More",
       "url": "https://govtjobsalert.in/esis-hospital-solapur-recruitment-2026/",
@@ -2011,23 +1481,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-16T00:38:53.869Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
-    },
-    "url|https://govtjobsalert.in/udgir-taluka-kotwal-recruitment-2026": {
-      "title": "Udgir Taluka Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/udgir-taluka-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 11,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T00:38:53.869Z",
-      "lastSeen": "2026-12-16T23:09:26.798Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/gp-yavatmal-guest-lecturer-recruitment-2026": {
       "title": "Government Polytechnic Yavatmal Recruitment 2026",
@@ -2109,150 +1563,6 @@
       "firstSeen": "2026-12-16T07:44:18.542Z",
       "lastSeen": "2026-12-17T11:11:36.487Z"
     },
-    "url|https://govtjobsalert.in/umred-taluka-kotwal-recruitment-2026": {
-      "title": "Umred Taluka Kotwal Mahsul Sevak Recruitment 2026",
-      "url": "https://govtjobsalert.in/umred-taluka-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 15,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T15:34:20.818Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/nashik-kotwal-recruitment-2026": {
-      "title": "Nashik Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/nashik-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 155,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T15:34:20.818Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/ramtek-taluka-kotwal-recruitment-2026": {
-      "title": "Ramtek Taluka Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/ramtek-taluka-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 4,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T15:34:20.818Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/mouda-taluka-kotwal-recruitment-2026": {
-      "title": "Mouda Taluka Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/mouda-taluka-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 8,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T15:34:20.818Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/kamptee-taluka-kotwal-recruitment-2026": {
-      "title": "Kamptee Taluka Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/kamptee-taluka-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T15:34:20.818Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/chikhli-taluka-kotwal-recruitment-2026": {
-      "title": "Chikhli Taluka Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/chikhli-taluka-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 10,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T15:34:20.818Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/ambad-kotwal-mahsul-sevak-recruitment-2026": {
-      "title": "Ambad Kotwal (Mahsul Sevak) Recruitment 2026",
-      "url": "https://govtjobsalert.in/ambad-kotwal-mahsul-sevak-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 17,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T15:34:20.818Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/nanded-revenue-servant-kotwal-recruitment-2026": {
-      "title": "Nanded Revenue Servant (Kotwal) Recruitment 2026",
-      "url": "https://govtjobsalert.in/nanded-revenue-servant-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 191,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T15:34:20.818Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/ahilyanagar-revenue-sevak-kotwal-recruitment-2026": {
-      "title": "Ahilyanagar Revenue Sevak (Kotwal) 2026",
-      "url": "https://govtjobsalert.in/ahilyanagar-revenue-sevak-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": null,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T15:34:20.818Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
     "url|https://govtjobsalert.in/mjpru-guest-faculty-recruitment-2026": {
       "title": "MJPRU Guest Faculty Recruitment 2026",
       "url": "https://govtjobsalert.in/mjpru-guest-faculty-recruitment-2026/",
@@ -2266,54 +1576,6 @@
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-16T15:34:20.818Z",
       "lastSeen": "2026-12-19T19:54:53.950Z"
-    },
-    "url|https://govtjobsalert.in/palghar-kotwal-mahsul-sevak-recruitment-2026": {
-      "title": "Palghar Mahsul Sevak (Kotwal) Recruitment 2026",
-      "url": "https://govtjobsalert.in/palghar-kotwal-mahsul-sevak-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 122,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T15:34:20.818Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/latur-taluka-kotwal-mahsul-sevak-recruitment-2026": {
-      "title": "Latur Taluka Kotwal Mahsul Sevak Recruitment 2026",
-      "url": "https://govtjobsalert.in/latur-taluka-kotwal-mahsul-sevak-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 11,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T15:34:20.818Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/ausa-taluka-kotwal-recruitment-2026": {
-      "title": "Ausa Taluka Kotwal Mahsul Sevak Recruitment 2026",
-      "url": "https://govtjobsalert.in/ausa-taluka-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 13,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T15:34:20.818Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
     },
     "url|https://govtjobsalert.in/kptcl-escom-recruitment-2026": {
       "title": "KPTCL Junior Powerman & Attendant Recruitment 2026",
@@ -2380,279 +1642,6 @@
       "firstSeen": "2026-12-16T15:34:20.818Z",
       "lastSeen": "2026-12-17T11:11:36.487Z"
     },
-    "url|https://govtjobsalert.in/bhokardan-sdo-revenue-servant-kotwal-recruitment-2026": {
-      "title": "Bhokardan SDO Office Revenue Servant Recruitment 2026",
-      "url": "https://govtjobsalert.in/bhokardan-sdo-revenue-servant-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 12,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/partur-taluka-kotwal-recruitment-2026": {
-      "title": "Partur Taluka Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/partur-taluka-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 11,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/ireda-apprentice-recruitment-2026": {
-      "title": "IREDA Apprentice 2026: Finance & Accounts, IT",
-      "url": "https://govtjobsalert.in/ireda-apprentice-recruitment-2026/",
-      "category": "psu",
-      "admitCard": false,
-      "posts": 10,
-      "quals": [
-        "diploma",
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-22T21:37:21.906Z"
-    },
-    "url|https://govtjobsalert.in/wardha-taluka-kotwal-recruitment-2026": {
-      "title": "Wardha Taluka Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/wardha-taluka-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 8,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/hingna-taluka-kotwal-recruitment-2026": {
-      "title": "Hingna Taluka Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/hingna-taluka-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 6,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/nilanga-taluka-kotwal-recruitment-2026": {
-      "title": "Nilanga Taluka Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/nilanga-taluka-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 6,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/akola-mahasul-sevak-kotwal-recruitment-2026": {
-      "title": "Akola Mahasul Sevak (Kotwal) Recruitment 2026",
-      "url": "https://govtjobsalert.in/akola-mahasul-sevak-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 80,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/parli-vaijnath-taluka-kotwal-recruitment-2026": {
-      "title": "Parli Vaijnath Taluka Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/parli-vaijnath-taluka-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 6,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/kalmeshwar-tahsil-kotwal-recruitment-2026": {
-      "title": "Kalmeshwar Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/kalmeshwar-tahsil-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 9,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/kuhi-tahsil-mahsul-sevak-kotwal-recruitment-2026": {
-      "title": "Kuhi Tahsil Office Mahsul Sevak Recruitment 2026",
-      "url": "https://govtjobsalert.in/kuhi-tahsil-mahsul-sevak-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 13,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/karad-tahsil-mahsul-sevak-kotwal-recruitment-2026": {
-      "title": "Karad Tahsil Office Mahsul Sevak Recruitment 2026",
-      "url": "https://govtjobsalert.in/karad-tahsil-mahsul-sevak-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 11,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/manora-tahsil-mahsul-sevak-kotwal-recruitment-2026": {
-      "title": "Manora Tahsil Office Mahsul Sevak Recruitment 2026",
-      "url": "https://govtjobsalert.in/manora-tahsil-mahsul-sevak-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 8,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/katol-tahsil-office-kotwal-recruitment-2026": {
-      "title": "Katol Tahsil Office Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/katol-tahsil-office-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 10,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/bhiwapur-tahsil-kotwal-recruitment-2026": {
-      "title": "Bhiwapur Tahsil Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/bhiwapur-tahsil-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 9,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/dhanora-tahsil-kotwal-recruitment-2026": {
-      "title": "Dhanora Tahsil Office Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/dhanora-tahsil-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 8,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/narkhed-kotwal-recruitment-2026": {
-      "title": "Narkhed Tahsil Office Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/narkhed-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 12,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
-    "url|https://govtjobsalert.in/dlsa-boudh-para-legal-volunteer-recruitment-2026": {
-      "title": "DLSA Boudh Para Legal Volunteer Recruitment 2026",
-      "url": "https://govtjobsalert.in/dlsa-boudh-para-legal-volunteer-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": null,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-16T23:09:26.798Z",
-      "lastSeen": "2026-12-17T11:11:36.487Z"
-    },
     "url|https://govtjobsalert.in/bhel-haridwar-technical-consultant-recruitment-2026": {
       "title": "BHEL Haridwar Recruitment 2026",
       "url": "https://govtjobsalert.in/bhel-haridwar-technical-consultant-recruitment-2026/",
@@ -2696,70 +1685,6 @@
         "pg"
       ],
       "closesOn": "2027-01-15T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-19T10:15:16.457Z"
-    },
-    "url|https://govtjobsalert.in/ner-tahsil-kotwal-recruitment-2026": {
-      "title": "Ner Tahsil Office Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/ner-tahsil-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 6,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-19T10:15:16.457Z"
-    },
-    "url|https://govtjobsalert.in/mahagaon-tahsil-kotwal-recruitment-2026": {
-      "title": "Mahagaon Tahsil Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/mahagaon-tahsil-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-19T10:15:16.457Z"
-    },
-    "url|https://govtjobsalert.in/nandurbar-kotwal-recruitment-2026": {
-      "title": "Nandurbar Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/nandurbar-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 10,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-19T10:15:16.457Z"
-    },
-    "url|https://govtjobsalert.in/karanja-tahsil-revenue-servant-kotwal-recruitment-2026": {
-      "title": "Karanja Tahsil Revenue Servant Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/karanja-tahsil-revenue-servant-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 8,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
       "examDate": null,
       "exam": null,
       "origin": "govtjobsalert",
@@ -2812,7 +1737,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/icar-crida-nicra-srf-young-professional-walk-in-2026": {
       "title": "ICAR-CRIDA SRF & Young Professional-II Recruitment 2026",
@@ -2846,22 +1771,6 @@
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-17T11:11:36.487Z",
       "lastSeen": "2026-12-20T20:13:00.387Z"
-    },
-    "url|https://govtjobsalert.in/paranda-taluka-kotwal-mahsul-sevak-recruitment-2026": {
-      "title": "Paranda Taluka Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/paranda-taluka-kotwal-mahsul-sevak-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 3,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-18T10:44:30.402Z"
     },
     "url|https://govtjobsalert.in/cmoh-purulia-recruitment-2026-2": {
       "title": "CMOH Purulia Block Data Manager & More",
@@ -2912,22 +1821,6 @@
       "firstSeen": "2026-12-17T11:11:36.487Z",
       "lastSeen": "2026-12-23T11:45:03.529Z"
     },
-    "url|https://govtjobsalert.in/nagpur-city-kotwal-recruitment-2026": {
-      "title": "Nagpur City Tahsil Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/nagpur-city-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 6,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-18T10:44:30.402Z"
-    },
     "url|https://govtjobsalert.in/nusrl-ranchi-recruitment-2026-contractual-posts": {
       "title": "NUSRL Ranchi Assistant Engineer, Head of HR & More",
       "url": "https://govtjobsalert.in/nusrl-ranchi-recruitment-2026-contractual-posts/",
@@ -2975,22 +1868,6 @@
       "firstSeen": "2026-12-17T11:11:36.487Z",
       "lastSeen": "2026-12-18T10:44:30.402Z"
     },
-    "url|https://govtjobsalert.in/wani-tahsil-kotwal-recruitment-2026": {
-      "title": "Wani Tahsil Office Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/wani-tahsil-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 9,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-18T10:44:30.402Z"
-    },
     "url|https://govtjobsalert.in/cmo-muzaffarnagar-medical-officer-recruitment-2026": {
       "title": "CMO Muzaffarnagar Medical Officer Recruitment 2026",
       "url": "https://govtjobsalert.in/cmo-muzaffarnagar-medical-officer-recruitment-2026/",
@@ -3001,166 +1878,6 @@
         "graduate"
       ],
       "closesOn": "2027-01-01T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/gondia-collector-office-kotwal-recruitment-2026": {
-      "title": "Collector Office Gondia Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/gondia-collector-office-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 42,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/kalamb-tahsil-kotwal-recruitment-2026": {
-      "title": "Kalamb Tahsil Office Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/kalamb-tahsil-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 7,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/bseidc-ae-je-civil-recruitment-2026": {
-      "title": "BSEIDC Assistant Engineer, Junior Engineer & More",
-      "url": "https://govtjobsalert.in/bseidc-ae-je-civil-recruitment-2026/",
-      "category": "psu",
-      "admitCard": false,
-      "posts": 264,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-19T10:15:16.457Z"
-    },
-    "url|https://govtjobsalert.in/jaoli-medha-tahsil-office-kotwal-recruitment-2026": {
-      "title": "Jaoli Tahsil Office Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/jaoli-medha-tahsil-office-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 9,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/tuljapur-kotwal-recruitment-2026": {
-      "title": "Tuljapur Taluka Revenue Servant Recruitment 2026",
-      "url": "https://govtjobsalert.in/tuljapur-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/dharashiv-revenue-sevak-kotwal-recruitment-2026": {
-      "title": "Dharashiv Taluka Revenue Sevak Recruitment 2026",
-      "url": "https://govtjobsalert.in/dharashiv-revenue-sevak-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/bhum-taluka-kotwal-recruitment-2026": {
-      "title": "Bhum Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/bhum-taluka-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/iima-research-associate-recruitment-2026": {
-      "title": "IIMA Research Associate Recruitment 2026",
-      "url": "https://govtjobsalert.in/iima-research-associate-recruitment-2026/",
-      "category": "central",
-      "admitCard": false,
-      "posts": null,
-      "quals": [
-        "pg"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/khed-revenue-servant-kotwal-recruitment-2026": {
-      "title": "Khed Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/khed-revenue-servant-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/tahsildar-dapoli-kotwal-recruitment-2026": {
-      "title": "Dapoli Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/tahsildar-dapoli-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 11,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
       "examDate": null,
       "exam": null,
       "origin": "govtjobsalert",
@@ -3182,88 +1899,6 @@
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-17T11:11:36.487Z",
       "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/khammam-district-divyang-backlog-recruitment-2026": {
-      "title": "Khammam District Office Subordinate, P.H. Worker & More",
-      "url": "https://govtjobsalert.in/khammam-district-divyang-backlog-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 19,
-      "quals": [
-        "10th",
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/saoner-tahsil-office-kotwal-recruitment-2026": {
-      "title": "Saoner Tahsil Office Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/saoner-tahsil-office-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 13,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/nagpur-rural-tahsil-kotwal-recruitment-2026": {
-      "title": "Nagpur (Rural) Tahsil Revenue Servant (Kotwal) 2026",
-      "url": "https://govtjobsalert.in/nagpur-rural-tahsil-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 8,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/bhandara-tahsil-kotwal-recruitment-2026": {
-      "title": "Bhandara Tahsil Office Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/bhandara-tahsil-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 7,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T11:11:36.487Z",
-      "lastSeen": "2026-12-17T20:40:30.650Z"
-    },
-    "url|https://govtjobsalert.in/chittoor-dwcweo-one-stop-centre-recruitment-2026": {
-      "title": "Chittoor DW&CW&EO Counsellor, Case Worker & More",
-      "url": "https://govtjobsalert.in/chittoor-dwcweo-one-stop-centre-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 6,
-      "quals": [
-        "10th",
-        "diploma"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-20T20:13:00.387Z"
     },
     "url|https://govtjobsalert.in/kuakonda-gram-rozgar-sahayak-recruitment-2026": {
       "title": "Janpad Panchayat Kuakonda Gram Rozgar Recruitment 2026",
@@ -3314,54 +1949,6 @@
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-17T20:40:30.650Z",
       "lastSeen": "2026-12-20T20:13:00.387Z"
-    },
-    "url|https://govtjobsalert.in/tahsil-office-maregaon-kotwal-recruitment-2026": {
-      "title": "Tahsil Office Maregaon Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/tahsil-office-maregaon-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-20T20:13:00.387Z"
-    },
-    "url|https://govtjobsalert.in/darwha-kotwal-recruitment-2026": {
-      "title": "Tahsil Office Darwha Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/darwha-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 10,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-20T20:13:00.387Z"
-    },
-    "url|https://govtjobsalert.in/tahsil-office-arni-kotwal-recruitment-2026": {
-      "title": "Tahsil Office Arni Revenue Servant Recruitment 2026",
-      "url": "https://govtjobsalert.in/tahsil-office-arni-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 6,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T19:54:53.950Z"
     },
     "url|https://govtjobsalert.in/esic-noida-senior-resident-recruitment-2026": {
       "title": "ESIC Noida Senior Resident Recruitment 2026",
@@ -3427,152 +2014,6 @@
       "firstSeen": "2026-12-17T20:40:30.650Z",
       "lastSeen": "2026-12-21T12:13:53.668Z"
     },
-    "url|https://govtjobsalert.in/siddipet-district-pwd-backlog-recruitment-2026": {
-      "title": "Siddipet District Recruitment 2026",
-      "url": "https://govtjobsalert.in/siddipet-district-pwd-backlog-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 30,
-      "quals": [
-        "10th",
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T19:54:53.950Z"
-    },
-    "url|https://govtjobsalert.in/tehsildar-office-sakoli-kotwal-recruitment-2026": {
-      "title": "Sakoli Revenue Servant (Kotwal) Recruitment 2026",
-      "url": "https://govtjobsalert.in/tehsildar-office-sakoli-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T19:54:53.950Z"
-    },
-    "url|https://govtjobsalert.in/pauni-revenue-servant-kotwal-recruitment-2026": {
-      "title": "Tehsildar Office Pauni Revenue Servant Recruitment 2026",
-      "url": "https://govtjobsalert.in/pauni-revenue-servant-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 17,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T19:54:53.950Z"
-    },
-    "url|https://govtjobsalert.in/aiims-nagpur-nuclear-medicine-recruitment-2026": {
-      "title": "AIIMS Nagpur Technologist, Technical Officer & More",
-      "url": "https://govtjobsalert.in/aiims-nagpur-nuclear-medicine-recruitment-2026/",
-      "category": "medical",
-      "admitCard": false,
-      "posts": 6,
-      "quals": [
-        "diploma",
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T19:54:53.950Z"
-    },
-    "url|https://govtjobsalert.in/tehsildar-amravati-kotwal-recruitment-2026": {
-      "title": "Tehsildar Office Amravati Kotwal Revenue Servant 2026",
-      "url": "https://govtjobsalert.in/tehsildar-amravati-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 25,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T19:54:53.950Z"
-    },
-    "url|https://govtjobsalert.in/tahsildar-washim-revenue-servant-kotwal-recruitment-2026": {
-      "title": "Tahsildar Washim Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/tahsildar-washim-revenue-servant-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 10,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T19:54:53.950Z"
-    },
-    "url|https://govtjobsalert.in/sengaon-kotwal-recruitment-2026": {
-      "title": "Tahsil Office Sengaon Revenue Servant Recruitment 2026",
-      "url": "https://govtjobsalert.in/sengaon-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 6,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T19:54:53.950Z"
-    },
-    "url|https://govtjobsalert.in/tahsil-office-ralegaon-kotwal-recruitment-2026": {
-      "title": "Tahsil Office Ralegaon Revenue Servant Recruitment 2026",
-      "url": "https://govtjobsalert.in/tahsil-office-ralegaon-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 8,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T19:54:53.950Z"
-    },
-    "url|https://govtjobsalert.in/tahsil-office-kelapur-kotwal-recruitment-2026": {
-      "title": "Tahsil Office Kelapur Revenue Servant Recruitment 2026",
-      "url": "https://govtjobsalert.in/tahsil-office-kelapur-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 6,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T19:54:53.950Z"
-    },
     "url|https://govtjobsalert.in/up-police-si-asi-clerk-accounts-recruitment-2026": {
       "title": "UP Police SI, ASI Clerk & Accounts Recruitment 2026",
       "url": "https://govtjobsalert.in/up-police-si-asi-clerk-accounts-recruitment-2026/",
@@ -3606,133 +2047,6 @@
       "firstSeen": "2026-12-17T20:40:30.650Z",
       "lastSeen": "2026-12-23T21:25:53.182Z"
     },
-    "url|https://govtjobsalert.in/visakhapatnam-district-court-sjm-recruitment-2026": {
-      "title": "Visakhapatnam Court Special Judicial Magistrate 2026",
-      "url": "https://govtjobsalert.in/visakhapatnam-district-court-sjm-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T10:15:16.457Z"
-    },
-    "url|https://govtjobsalert.in/rabindranath-thakur-vishwavidyalaya-recruitment-2026": {
-      "title": "Rabindranath Thakur Vishwavidyalaya Professor & More",
-      "url": "https://govtjobsalert.in/rabindranath-thakur-vishwavidyalaya-recruitment-2026/",
-      "category": "teaching",
-      "admitCard": false,
-      "posts": 16,
-      "quals": [
-        "pg"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-22T21:37:21.906Z"
-    },
-    "url|https://govtjobsalert.in/tahsil-office-buldhana-kotwal-recruitment-2026": {
-      "title": "Tahsil Office Buldhana Revenue Servant Recruitment 2026",
-      "url": "https://govtjobsalert.in/tahsil-office-buldhana-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T10:15:16.457Z"
-    },
-    "url|https://govtjobsalert.in/jalna-kotwal-recruitment-2026": {
-      "title": "Jalna Revenue Servant (Kotwal) Recruitment 2026",
-      "url": "https://govtjobsalert.in/jalna-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 10,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T10:15:16.457Z"
-    },
-    "url|https://govtjobsalert.in/iocl-haldia-refinery-apprentice-recruitment-2026": {
-      "title": "IOCL Haldia Refinery Apprentice Recruitment 2026",
-      "url": "https://govtjobsalert.in/iocl-haldia-refinery-apprentice-recruitment-2026/",
-      "category": "psu",
-      "admitCard": false,
-      "posts": 75,
-      "quals": [
-        "diploma",
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-23T21:25:53.182Z"
-    },
-    "url|https://govtjobsalert.in/ghatanji-tahsil-kotwal-recruitment-2026": {
-      "title": "Tahsil Office Ghatanji Revenue Servant Recruitment 2026",
-      "url": "https://govtjobsalert.in/ghatanji-tahsil-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 9,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T10:15:16.457Z"
-    },
-    "url|https://govtjobsalert.in/malegaon-washim-kotwal-recruitment-2026": {
-      "title": "Tahsil Office Malegaon Revenue Servant (Kotwal) 2026",
-      "url": "https://govtjobsalert.in/malegaon-washim-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 7,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T10:15:16.457Z"
-    },
-    "url|https://govtjobsalert.in/tahsildar-office-risod-kotwal-recruitment-2026": {
-      "title": "Tahsildar Office Risod Revenue Servant Recruitment 2026",
-      "url": "https://govtjobsalert.in/tahsildar-office-risod-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 6,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T10:15:16.457Z"
-    },
     "url|https://govtjobsalert.in/rcfl-recruitment-2026-crane-operator-nurse-boiler-operator": {
       "title": "RCFL Equipment Attendant, Nurse & More Recruitment 2026",
       "url": "https://govtjobsalert.in/rcfl-recruitment-2026-crane-operator-nurse-boiler-operator/",
@@ -3760,22 +2074,6 @@
         "graduate"
       ],
       "closesOn": "2027-01-11T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-17T20:40:30.650Z",
-      "lastSeen": "2026-12-19T10:15:16.457Z"
-    },
-    "url|https://govtjobsalert.in/iit-ism-dhanbad-ipdf-recruitment-2026": {
-      "title": "IIT (ISM) Dhanbad IPDF Institute Recruitment 2026",
-      "url": "https://govtjobsalert.in/iit-ism-dhanbad-ipdf-recruitment-2026/",
-      "category": "central",
-      "admitCard": false,
-      "posts": 15,
-      "quals": [
-        "pg"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
       "examDate": null,
       "exam": null,
       "origin": "govtjobsalert",
@@ -3826,22 +2124,6 @@
         "pg"
       ],
       "closesOn": "2027-01-11T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-18T10:44:30.402Z",
-      "lastSeen": "2026-12-21T23:10:03.626Z"
-    },
-    "url|https://govtjobsalert.in/kea-agriculture-officer-aao-recruitment-2026": {
-      "title": "KEA Agriculture Officer & More",
-      "url": "https://govtjobsalert.in/kea-agriculture-officer-aao-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 1082,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
       "examDate": null,
       "exam": null,
       "origin": "govtjobsalert",
@@ -3913,38 +2195,6 @@
       "firstSeen": "2026-12-18T10:44:30.402Z",
       "lastSeen": "2026-12-21T23:10:03.626Z"
     },
-    "url|https://govtjobsalert.in/kea-agriculture-officer-recruitment-2026": {
-      "title": "KEA Agriculture Officer & More",
-      "url": "https://govtjobsalert.in/kea-agriculture-officer-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 304,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-18T10:44:30.402Z",
-      "lastSeen": "2026-12-21T12:13:53.668Z"
-    },
-    "url|https://govtjobsalert.in/mulchera-tahsil-revenue-servant-kotwal-recruitment-2026": {
-      "title": "Mulchera Tahsil Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/mulchera-tahsil-revenue-servant-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-18T10:44:30.402Z",
-      "lastSeen": "2026-12-21T12:13:53.668Z"
-    },
     "url|https://govtjobsalert.in/hprca-junior-coach-recruitment-2026": {
       "title": "HPRCA Junior Coach Gym Fitness, Swimming & More",
       "url": "https://govtjobsalert.in/hprca-junior-coach-recruitment-2026/",
@@ -3992,22 +2242,6 @@
       "firstSeen": "2026-12-18T10:44:30.402Z",
       "lastSeen": "2026-12-22T21:37:21.906Z"
     },
-    "url|https://govtjobsalert.in/mandangad-tahsil-kotwal-recruitment-2026": {
-      "title": "Mandangad Tahsil Office Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/mandangad-tahsil-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-18T10:44:30.402Z",
-      "lastSeen": "2026-12-21T12:13:53.668Z"
-    },
     "url|https://govtjobsalert.in/gp-amravati-visiting-lecturer-recruitment-2026": {
       "title": "GP Amravati Visiting Lecturer Recruitment 2026",
       "url": "https://govtjobsalert.in/gp-amravati-visiting-lecturer-recruitment-2026/",
@@ -4041,22 +2275,6 @@
       "firstSeen": "2026-12-18T10:44:30.402Z",
       "lastSeen": "2026-12-26T20:14:54.974Z"
     },
-    "url|https://govtjobsalert.in/ratnagiri-mahsul-sevak-kotwal-recruitment-2026": {
-      "title": "Ratnagiri Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/ratnagiri-mahsul-sevak-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 8,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-18T10:44:30.402Z",
-      "lastSeen": "2026-12-21T12:13:53.668Z"
-    },
     "url|https://govtjobsalert.in/dhs-andaman-nicobar-radiographer-lab-assistant-2026": {
       "title": "DHS Andaman & Nicobar Recruitment 2026",
       "url": "https://govtjobsalert.in/dhs-andaman-nicobar-radiographer-lab-assistant-2026/",
@@ -4074,22 +2292,6 @@
       "firstSeen": "2026-12-18T10:44:30.402Z",
       "lastSeen": "2026-12-21T12:13:53.668Z"
     },
-    "url|https://govtjobsalert.in/nit-kurukshetra-adjunct-faculty-recruitment-2026": {
-      "title": "NIT Kurukshetra Adjunct Faculty Recruitment 2026",
-      "url": "https://govtjobsalert.in/nit-kurukshetra-adjunct-faculty-recruitment-2026/",
-      "category": "teaching",
-      "admitCard": false,
-      "posts": null,
-      "quals": [
-        "pg"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-18T10:44:30.402Z",
-      "lastSeen": "2026-12-22T21:37:21.906Z"
-    },
     "url|https://govtjobsalert.in/jangaon-district-court-recruitment-2026": {
       "title": "Jangaon District Court Senior Assistant, Typist & More",
       "url": "https://govtjobsalert.in/jangaon-district-court-recruitment-2026/",
@@ -4106,22 +2308,6 @@
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-18T10:44:30.402Z",
       "lastSeen": "2026-12-21T12:13:53.668Z"
-    },
-    "url|https://govtjobsalert.in/kalamnuri-revenue-servant-kotwal-recruitment-2026": {
-      "title": "Kalamnuri Kotwal December Recruitment 2026",
-      "url": "https://govtjobsalert.in/kalamnuri-revenue-servant-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 9,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-18T10:44:30.402Z",
-      "lastSeen": "2026-12-20T20:13:00.387Z"
     },
     "url|https://govtjobsalert.in/iit-kharagpur-security-officer-inspector-recruitment-2026": {
       "title": "IIT Kharagpur Assistant Security Officer Gr.-II & More",
@@ -4149,38 +2335,6 @@
         "diploma"
       ],
       "closesOn": "2027-01-05T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-18T20:40:49.990Z",
-      "lastSeen": "2026-12-21T23:10:03.626Z"
-    },
-    "url|https://govtjobsalert.in/tahsil-office-aundha-nagnath-kotwal-recruitment-2026": {
-      "title": "Aundha Nagnath Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/tahsil-office-aundha-nagnath-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 8,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-18T20:40:49.990Z",
-      "lastSeen": "2026-12-21T23:10:03.626Z"
-    },
-    "url|https://govtjobsalert.in/hingoli-kotwal-recruitment-2026": {
-      "title": "Tahsil Office Hingoli Revenue Servant Recruitment 2026",
-      "url": "https://govtjobsalert.in/hingoli-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 12,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
       "examDate": null,
       "exam": null,
       "origin": "govtjobsalert",
@@ -4253,22 +2407,6 @@
       "firstSeen": "2026-12-18T20:40:49.990Z",
       "lastSeen": "2026-12-21T23:10:03.626Z"
     },
-    "url|https://govtjobsalert.in/tahsil-office-malshiras-kotwal-recruitment-2026": {
-      "title": "Malshiras Tahsil Kotwal Revenue Servant 2026",
-      "url": "https://govtjobsalert.in/tahsil-office-malshiras-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 8,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-18T20:40:49.990Z",
-      "lastSeen": "2026-12-21T23:10:03.626Z"
-    },
     "url|https://govtjobsalert.in/apsc-assistant-accounts-officer-apgcl-recruitment-2026": {
       "title": "APSC Assistant Accounts Officer Recruitment 2026",
       "url": "https://govtjobsalert.in/apsc-assistant-accounts-officer-apgcl-recruitment-2026/",
@@ -4297,7 +2435,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-18T20:40:49.990Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/kerala-psc-recruitment-2026-cat-221-to-253": {
       "title": "Kerala PSC Recruitment 2026",
@@ -4377,38 +2515,6 @@
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-19T19:54:53.950Z",
       "lastSeen": "2026-12-24T21:22:38.870Z"
-    },
-    "url|https://govtjobsalert.in/paschim-medinipur-dhfws-recruitment-2026": {
-      "title": "Paschim Medinipur DHFWS Recruitment 2026",
-      "url": "https://govtjobsalert.in/paschim-medinipur-dhfws-recruitment-2026/",
-      "category": "medical",
-      "admitCard": false,
-      "posts": 20,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-19T19:54:53.950Z",
-      "lastSeen": "2026-12-22T21:37:21.906Z"
-    },
-    "url|https://govtjobsalert.in/zp-chandrapur-data-entry-operator-recruitment-2026": {
-      "title": "ZP Chandrapur Data Entry Operator Recruitment 2026",
-      "url": "https://govtjobsalert.in/zp-chandrapur-data-entry-operator-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "12th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-19T19:54:53.950Z",
-      "lastSeen": "2026-12-22T21:37:21.906Z"
     },
     "url|https://govtjobsalert.in/malda-medical-college-vrdl-recruitment-2026": {
       "title": "Malda Medical College Recruitment 2026",
@@ -4623,7 +2729,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-19T19:54:53.950Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/ecil-recruitment-2026-general-manager-dgm-manager-advt-13-14": {
       "title": "ECIL General Manager, Additional GM, Sr DGM, DGM & More",
@@ -4656,7 +2762,7 @@
       "exam": "RRB Group D",
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-19T19:54:53.950Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/ncpcr-consultant-recruitment-2026": {
       "title": "NCPCR Senior Technical Expert, Senior Consultant & More",
@@ -4689,22 +2795,6 @@
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-20T10:20:20.049Z",
       "lastSeen": "2026-12-22T21:37:21.906Z"
-    },
-    "url|https://govtjobsalert.in/abvmu-lucknow-professor-recruitment-2026": {
-      "title": "ABVMU Professor, Associate Professor & More",
-      "url": "https://govtjobsalert.in/abvmu-lucknow-professor-recruitment-2026/",
-      "category": "teaching",
-      "admitCard": false,
-      "posts": 9,
-      "quals": [
-        "pg"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-20T10:20:20.049Z",
-      "lastSeen": "2026-12-24T21:22:38.870Z"
     },
     "url|https://govtjobsalert.in/gmc-multi-purpose-assistant-recruitment-2026": {
       "title": "Guwahati Multi Purpose Assistant Recruitment 2026",
@@ -4739,23 +2829,6 @@
       "firstSeen": "2026-12-20T10:20:20.049Z",
       "lastSeen": "2026-12-22T21:37:21.906Z"
     },
-    "url|https://govtjobsalert.in/kudumbashree-buds-teacher-recruitment-2026": {
-      "title": "Kudumbashree Buds Teacher Recruitment 2026",
-      "url": "https://govtjobsalert.in/kudumbashree-buds-teacher-recruitment-2026/",
-      "category": "teaching",
-      "admitCard": false,
-      "posts": 44,
-      "quals": [
-        "12th",
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-20T10:20:20.049Z",
-      "lastSeen": "2026-12-22T21:37:21.906Z"
-    },
     "url|https://govtjobsalert.in/dlsa-moradabad-para-legal-volunteer-recruitment-2026": {
       "title": "DLSA Moradabad Para Legal Volunteer Recruitment 2026",
       "url": "https://govtjobsalert.in/dlsa-moradabad-para-legal-volunteer-recruitment-2026/",
@@ -4766,22 +2839,6 @@
         "10th"
       ],
       "closesOn": "2027-01-02T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-20T10:20:20.049Z",
-      "lastSeen": "2026-12-22T21:37:21.906Z"
-    },
-    "url|https://govtjobsalert.in/upsrtc-saharanpur-contract-driver-recruitment-2026": {
-      "title": "UPSRTC Saharanpur Contract Driver Recruitment 2026",
-      "url": "https://govtjobsalert.in/upsrtc-saharanpur-contract-driver-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 350,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
       "examDate": null,
       "exam": null,
       "origin": "govtjobsalert",
@@ -4803,39 +2860,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-20T10:20:20.049Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
-    },
-    "url|https://govtjobsalert.in/purandar-kotwal-recruitment-2026": {
-      "title": "Purandar Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/purandar-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 10,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-20T10:20:20.049Z",
-      "lastSeen": "2026-12-22T21:37:21.906Z"
-    },
-    "url|https://govtjobsalert.in/sdo-ambajogai-kotwal-recruitment-2026": {
-      "title": "SDO Ambajogai Revenue Servant (Kotwal) Recruitment 2026",
-      "url": "https://govtjobsalert.in/sdo-ambajogai-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 9,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-20T20:13:00.387Z",
-      "lastSeen": "2026-12-22T21:37:21.906Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/drdo-cabs-jrf-recruitment-2027": {
       "title": "DRDO CABS JRF Recruitment 2027",
@@ -4851,7 +2876,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-21T12:13:53.668Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/kgbv-jalaun-recruitment-2026": {
       "title": "KGBV Jalaun Recruitment 2026",
@@ -4951,22 +2976,6 @@
       "firstSeen": "2026-12-21T23:10:03.626Z",
       "lastSeen": "2026-12-23T11:45:03.529Z"
     },
-    "url|https://govtjobsalert.in/tahsil-office-vasmat-kotwal-recruitment-2026": {
-      "title": "Tahsil Office Vasmat Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/tahsil-office-vasmat-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 10,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-21T23:10:03.626Z",
-      "lastSeen": "2026-12-23T11:45:03.529Z"
-    },
     "url|https://govtjobsalert.in/visva-bharati-block-fellow-recruitment-2026": {
       "title": "Visva-Bharati Block Fellows Recruitment 2026",
       "url": "https://govtjobsalert.in/visva-bharati-block-fellow-recruitment-2026/",
@@ -5026,22 +3035,6 @@
         "pg"
       ],
       "closesOn": "2027-01-11T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-21T23:10:03.626Z",
-      "lastSeen": "2026-12-23T11:45:03.529Z"
-    },
-    "url|https://govtjobsalert.in/khamgaon-tahsil-office-mahsul-sevak-kotwal-recruitment-2026": {
-      "title": "Khamgaon Tahsil Office Mahsul Sevak Recruitment 2026",
-      "url": "https://govtjobsalert.in/khamgaon-tahsil-office-mahsul-sevak-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 7,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
       "examDate": null,
       "exam": null,
       "origin": "govtjobsalert",
@@ -5115,38 +3108,6 @@
       "firstSeen": "2026-12-21T23:10:03.626Z",
       "lastSeen": "2026-12-22T11:58:46.347Z"
     },
-    "url|https://govtjobsalert.in/dhs-lakshadweep-recruitment-2026-specialist-doctors-gdmo": {
-      "title": "DHS Lakshadweep Recruitment 2026",
-      "url": "https://govtjobsalert.in/dhs-lakshadweep-recruitment-2026-specialist-doctors-gdmo/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 10,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-21T23:10:03.626Z",
-      "lastSeen": "2026-12-23T11:45:03.529Z"
-    },
-    "url|https://govtjobsalert.in/sdo-beed-revenue-sevak-kotwal-recruitment-2026": {
-      "title": "SDO Beed Revenue Sevak (Kotwal) Recruitment 2026",
-      "url": "https://govtjobsalert.in/sdo-beed-revenue-sevak-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 33,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-21T23:10:03.626Z",
-      "lastSeen": "2026-12-23T11:45:03.529Z"
-    },
     "url|https://govtjobsalert.in/sail-bhilai-chandrapur-young-professional-recruitment-2026": {
       "title": "SAIL Bhilai & Chandrapur Young Professionals 2026",
       "url": "https://govtjobsalert.in/sail-bhilai-chandrapur-young-professional-recruitment-2026/",
@@ -5163,22 +3124,6 @@
       "firstSeen": "2026-12-21T23:10:03.626Z",
       "lastSeen": "2026-12-24T11:51:40.430Z"
     },
-    "url|https://govtjobsalert.in/tahsil-office-sangrampur-kotwal-recruitment-2026": {
-      "title": "Tahsil Office Sangrampur Revenue Servant 2026",
-      "url": "https://govtjobsalert.in/tahsil-office-sangrampur-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-21T23:10:03.626Z",
-      "lastSeen": "2026-12-23T11:45:03.529Z"
-    },
     "url|https://govtjobsalert.in/naval-dockyard-visakhapatnam-apprentice-recruitment-2026": {
       "title": "Naval Dockyard Visakhapatnam Recruitment 2026",
       "url": "https://govtjobsalert.in/naval-dockyard-visakhapatnam-apprentice-recruitment-2026/",
@@ -5194,55 +3139,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-21T23:10:03.626Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
-    },
-    "url|https://govtjobsalert.in/tahsil-office-jalgaon-jamod-kotwal-recruitment-2026": {
-      "title": "Tahsil Office Jalgaon Jamod Kotwal Recruitment 2026",
-      "url": "https://govtjobsalert.in/tahsil-office-jalgaon-jamod-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 6,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-21T23:10:03.626Z",
-      "lastSeen": "2026-12-23T11:45:03.529Z"
-    },
-    "url|https://govtjobsalert.in/tumsar-tahsildar-mahasul-sevak-kotwal-recruitment-2026": {
-      "title": "Tahsildar Office Tumsar Mahasul Sevak Recruitment 2026",
-      "url": "https://govtjobsalert.in/tumsar-tahsildar-mahasul-sevak-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 14,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-21T23:10:03.626Z",
-      "lastSeen": "2026-12-23T11:45:03.529Z"
-    },
-    "url|https://govtjobsalert.in/sdo-patoda-revenue-sevak-kotwal-recruitment-2026": {
-      "title": "SDO Office Patoda Revenue Sevak Recruitment 2026",
-      "url": "https://govtjobsalert.in/sdo-patoda-revenue-sevak-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 16,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-21T23:10:03.626Z",
-      "lastSeen": "2026-12-23T11:45:03.529Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/rrc-wr-sports-quota-eligibility-list-2026-part-2": {
       "title": "RRC WR Sports Quota Eligibility List 2026 Part II",
@@ -5737,23 +3634,6 @@
       "firstSeen": "2026-12-22T21:37:21.906Z",
       "lastSeen": "2026-12-24T11:51:40.430Z"
     },
-    "url|https://govtjobsalert.in/thiruvarur-district-health-society-recruitment-2026": {
-      "title": "Thiruvarur District Health Society Recruitment 2026",
-      "url": "https://govtjobsalert.in/thiruvarur-district-health-society-recruitment-2026/",
-      "category": "medical",
-      "admitCard": false,
-      "posts": 10,
-      "quals": [
-        "10th",
-        "diploma"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-22T21:37:21.906Z",
-      "lastSeen": "2026-12-24T11:51:40.430Z"
-    },
     "url|https://govtjobsalert.in/tnmsc-contract-radiologist-recruitment-2026": {
       "title": "TNMSC Contract Radiologist Recruitment 2026",
       "url": "https://govtjobsalert.in/tnmsc-contract-radiologist-recruitment-2026/",
@@ -5930,7 +3810,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-23T11:45:03.529Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/atma-giridih-recruitment-2026": {
       "title": "ATMA Giridih Block Technology Manager & More",
@@ -6012,7 +3892,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-23T11:45:03.529Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/yadadri-bhuvanagiri-backlog-recruitment-2026": {
       "title": "Yadadri Bhuvanagiri Backlog Recruitment 2026",
@@ -6093,23 +3973,7 @@
       "exam": "CAPF AC",
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-23T11:45:03.529Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
-    },
-    "url|https://govtjobsalert.in/sindkhed-raja-mahsul-sevak-kotwal-recruitment-2026": {
-      "title": "Tahsil Office Sindkhed Raja Mahsul Sevak 2026",
-      "url": "https://govtjobsalert.in/sindkhed-raja-mahsul-sevak-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 7,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-23T11:45:03.529Z",
-      "lastSeen": "2026-12-24T11:51:40.430Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/gndu-teaching-non-teaching-recruitment-2026": {
       "title": "GNDU Clerk-cum-Junior DEO, Security Guard & More",
@@ -6255,7 +4119,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-23T21:25:53.182Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/cmo-etah-medical-officer-recruitment-2026": {
       "title": "CMO Etah Medical Officer & Female Medical Officer 2026",
@@ -6387,7 +4251,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-23T21:25:53.182Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/maharashtra-mmvd-vehicle-driver-recruitment-2026": {
       "title": "Maharashtra Vehicle Driver Recruitment 2026",
@@ -6520,7 +4384,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T11:51:40.430Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/hindu-college-guest-asst-professor-botany-2026": {
       "title": "Hindu College Assistant Professor (Guest) 2026",
@@ -6603,23 +4467,6 @@
       "firstSeen": "2026-12-24T11:51:40.430Z",
       "lastSeen": "2026-12-27T20:51:05.098Z"
     },
-    "url|https://govtjobsalert.in/pbti-recruitment-2026-scientific-officer-assistant": {
-      "title": "PBTI Recruitment 2026 – 7 Posts",
-      "url": "https://govtjobsalert.in/pbti-recruitment-2026-scientific-officer-assistant/",
-      "category": "psu",
-      "admitCard": false,
-      "posts": 7,
-      "quals": [
-        "pg",
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-24T11:51:40.430Z",
-      "lastSeen": "2026-12-27T20:51:05.098Z"
-    },
     "url|https://govtjobsalert.in/belagavi-district-court-recruitment-2026": {
       "title": "Belagavi District Court Peon, Typist & More",
       "url": "https://govtjobsalert.in/belagavi-district-court-recruitment-2026/",
@@ -6651,7 +4498,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T11:51:40.430Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/rcfl-officer-finance-e1-recruitment-2026": {
       "title": "RCFL Officer (Finance) E1 Recruitment 2026",
@@ -6683,7 +4530,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T11:51:40.430Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/iiit-pune-project-recruitment-2026": {
       "title": "IIIT Pune Research Associate-I, SRF, JRF & Intern 2026",
@@ -6717,39 +4564,6 @@
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T11:51:40.430Z",
       "lastSeen": "2026-12-31T22:01:07.825Z"
-    },
-    "url|https://govtjobsalert.in/tvvp-bhadradri-kothagudem-specialist-recruitment-2026": {
-      "title": "TVVP Kothagudem Medical Specialist 2026",
-      "url": "https://govtjobsalert.in/tvvp-bhadradri-kothagudem-specialist-recruitment-2026/",
-      "category": "medical",
-      "admitCard": false,
-      "posts": 12,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-24T11:51:40.430Z",
-      "lastSeen": "2026-12-26T20:14:54.974Z"
-    },
-    "url|https://govtjobsalert.in/mamc-delhi-mru-recruitment-2026": {
-      "title": "MAMC Delhi MRU Research Scientist-II & More",
-      "url": "https://govtjobsalert.in/mamc-delhi-mru-recruitment-2026/",
-      "category": "psu",
-      "admitCard": false,
-      "posts": 5,
-      "quals": [
-        "12th",
-        "diploma"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-24T11:51:40.430Z",
-      "lastSeen": "2026-12-26T20:14:54.974Z"
     },
     "url|https://govtjobsalert.in/cuk-guest-faculty-physical-education-recruitment-2026": {
       "title": "Central University of Kerala Guest Faculty 2026",
@@ -6929,24 +4743,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T11:51:40.430Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
-    },
-    "url|https://govtjobsalert.in/government-medical-college-jangaon-recruitment-2026": {
-      "title": "Government Medical College Jangaon Recruitment 2026",
-      "url": "https://govtjobsalert.in/government-medical-college-jangaon-recruitment-2026/",
-      "category": "medical",
-      "admitCard": false,
-      "posts": 83,
-      "quals": [
-        "10th",
-        "12th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-24T11:51:40.430Z",
-      "lastSeen": "2026-12-26T20:14:54.974Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/iit-delhi-non-teaching-recruitment-2026": {
       "title": "IIT Delhi Non-Teaching Technical Assistant & More",
@@ -7063,22 +4860,6 @@
       "firstSeen": "2026-12-24T11:51:40.430Z",
       "lastSeen": "2026-12-25T21:25:31.297Z"
     },
-    "url|https://govtjobsalert.in/satara-revenue-sevak-kotwal-recruitment-2026": {
-      "title": "Tahsil Office Satara Revenue Sevak Recruitment 2026",
-      "url": "https://govtjobsalert.in/satara-revenue-sevak-kotwal-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 9,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-24T11:51:40.430Z",
-      "lastSeen": "2026-12-25T21:25:31.297Z"
-    },
     "url|https://govtjobsalert.in/nit-warangal-group-a-recruitment-2026": {
       "title": "NIT Warangal Principal Officer & Deputy Librarian 2026",
       "url": "https://govtjobsalert.in/nit-warangal-group-a-recruitment-2026/",
@@ -7142,23 +4923,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T11:51:40.430Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
-    },
-    "url|https://govtjobsalert.in/dbatu-officer-on-special-duty-recruitment-2026": {
-      "title": "DBATU Officer on Special Duty Recruitment 2026",
-      "url": "https://govtjobsalert.in/dbatu-officer-on-special-duty-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 7,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-24T21:22:38.870Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/indian-navy-ssc-officer-recruitment-2027": {
       "title": "Indian Navy SSC Officer Executive, Electrical & More",
@@ -7174,7 +4939,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T21:22:38.870Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/zilla-parishad-bhandara-medical-officer-recruitment-2026": {
       "title": "ZP Bhandara Medical Officer Recruitment 2026",
@@ -7218,23 +4983,6 @@
         "12th"
       ],
       "closesOn": "2027-01-10T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-24T21:22:38.870Z",
-      "lastSeen": "2026-12-29T00:42:04.275Z"
-    },
-    "url|https://govtjobsalert.in/manipur-police-recruitment-2026": {
-      "title": "Manipur Police Constable, SI, ASI & More",
-      "url": "https://govtjobsalert.in/manipur-police-recruitment-2026/",
-      "category": "police",
-      "admitCard": false,
-      "posts": 2698,
-      "quals": [
-        "10th",
-        "12th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
       "examDate": null,
       "exam": null,
       "origin": "govtjobsalert",
@@ -7304,7 +5052,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T21:22:38.870Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/aiims-rajkot-junior-resident-recruitment-2026": {
       "title": "AIIMS Rajkot Junior Resident Medical & Dental 2026",
@@ -7336,7 +5084,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T21:22:38.870Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/nmdc-junior-engineer-recruitment-2026": {
       "title": "NMDC Junior Engineer Recruitment 2026",
@@ -7352,7 +5100,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T21:22:38.870Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/rites-assistant-manager-hr-recruitment-2026": {
       "title": "RITES Assistant Manager Recruitment 2026",
@@ -7368,7 +5116,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T21:22:38.870Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/eil-recruitment-2026-associate-engineer-technician": {
       "title": "EIL Associate Engineer & Technician Recruitment 2026",
@@ -7384,7 +5132,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T21:22:38.870Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/kadapa-court-special-judicial-magistrate-recruitment-2026": {
       "title": "Kadapa District Court Recruitment 2026",
@@ -7401,11 +5149,11 @@
       "lastSeen": "2026-12-28T13:36:10.959Z"
     },
     "url|https://govtjobsalert.in/mcd-mata-gujri-senior-resident-recruitment-2026": {
-      "title": "MCD Senior & Junior Resident Recruitment 2026",
+      "title": "MCD Mata Gujri Hospital Resident Recruitment 2026",
       "url": "https://govtjobsalert.in/mcd-mata-gujri-senior-resident-recruitment-2026/",
       "category": "medical",
       "admitCard": false,
-      "posts": 28,
+      "posts": 29,
       "quals": [
         "graduate",
         "pg"
@@ -7415,7 +5163,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T21:22:38.870Z",
-      "lastSeen": "2026-12-28T13:36:10.959Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/dlsa-jhajjar-para-legal-volunteer-recruitment-2026": {
       "title": "DLSA Jhajjar Para Legal Volunteer Recruitment 2026",
@@ -7480,7 +5228,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T21:22:38.870Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/esic-medical-college-sanathnagar-recruitment-2026": {
       "title": "ESIC Medical College Sanathnagar Senior Resident & More",
@@ -7497,7 +5245,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T21:22:38.870Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/up-higher-judicial-service-recruitment-2026": {
       "title": "UP Higher Judicial Service Recruitment 2026",
@@ -7527,10 +5275,10 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-24T21:22:38.870Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "SSC GD|2026||admit": {
-      "title": "SSC GD Medical Test 2026 Date Out, Check DV Constable Schedule, Admit Card",
+      "title": "SSC GD Medical Test 2026 Date Out, Admit Card Link Active, Check DV Constable Schedule",
       "url": "https://testbook.com/news/ssc-gd-medical-test-2026-date/",
       "category": "ssc",
       "admitCard": true,
@@ -7543,7 +5291,7 @@
       "exam": "SSC GD",
       "origin": "testbook",
       "firstSeen": "2026-12-24T21:22:38.870Z",
-      "lastSeen": "2026-12-24T21:22:38.870Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/manipur-technical-university-professor-recruitment-2026": {
       "title": "Manipur Technical University Recruitment 2026",
@@ -7559,7 +5307,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-25T11:43:55.628Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/dhs-vellore-recruitment-2026": {
       "title": "DHS Vellore Health Inspector, AYUSH Consultant & More",
@@ -7577,39 +5325,6 @@
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-25T11:43:55.628Z",
       "lastSeen": "2026-12-31T22:01:07.825Z"
-    },
-    "url|https://govtjobsalert.in/kea-lecturer-recruitment-2026": {
-      "title": "KEA Lecturer Kannada, English, History Lecturer & More",
-      "url": "https://govtjobsalert.in/kea-lecturer-recruitment-2026/",
-      "category": "teaching",
-      "admitCard": false,
-      "posts": 36,
-      "quals": [
-        "pg"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-25T11:43:55.628Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
-    },
-    "url|https://govtjobsalert.in/kea-pu-lecturer-recruitment-2026": {
-      "title": "KEA PU Lecturer Recruitment 2026",
-      "url": "https://govtjobsalert.in/kea-pu-lecturer-recruitment-2026/",
-      "category": "teaching",
-      "admitCard": false,
-      "posts": 778,
-      "quals": [
-        "graduate",
-        "pg"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-25T11:43:55.628Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
     },
     "url|https://govtjobsalert.in/janpad-panchayat-geedam-gram-rojgar-sahayak-recruitment-2026": {
       "title": "Janpad Panchayat Geedam Gram Rojgar Sahayak 2026",
@@ -7635,7 +5350,6 @@
       "admitCard": false,
       "posts": 6,
       "quals": [
-        "graduate",
         "pg"
       ],
       "closesOn": "2027-01-07T00:00:00.000Z",
@@ -7643,7 +5357,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-25T11:43:55.628Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/jkssb-junior-assistant-recruitment-2026": {
       "title": "JKSSB Junior Assistant Recruitment 2026",
@@ -7678,22 +5392,6 @@
       "firstSeen": "2026-12-25T11:43:55.628Z",
       "lastSeen": "2026-12-31T22:01:07.825Z"
     },
-    "url|https://govtjobsalert.in/bfuhs-faculty-recruitment-2026": {
-      "title": "BFUHS Faculty Professor, Associate Professor & More",
-      "url": "https://govtjobsalert.in/bfuhs-faculty-recruitment-2026/",
-      "category": "teaching",
-      "admitCard": false,
-      "posts": 24,
-      "quals": [
-        "pg"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-25T11:43:55.628Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
-    },
     "url|https://govtjobsalert.in/sddmasc-delhi-senior-resident-recruitment-2026": {
       "title": "SDDMASC Delhi Senior Resident Paediatrics, Obs & More",
       "url": "https://govtjobsalert.in/sddmasc-delhi-senior-resident-recruitment-2026/",
@@ -7718,31 +5416,14 @@
       "admitCard": false,
       "posts": 17,
       "quals": [
-        "pg"
+        "graduate"
       ],
       "closesOn": "2027-02-03T00:00:00.000Z",
       "examDate": null,
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-25T11:43:55.628Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
-    },
-    "url|https://govtjobsalert.in/icsil-photographer-aio-recruitment-2026": {
-      "title": "ICSIL Photographer & Assistant Information Officer 2026",
-      "url": "https://govtjobsalert.in/icsil-photographer-aio-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 36,
-      "quals": [
-        "12th",
-        "diploma"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-25T11:43:55.628Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/appsc-royalty-inspector-recruitment-2026": {
       "title": "APPSC Royalty Inspector Recruitment 2026",
@@ -7774,7 +5455,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-25T11:43:55.628Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/cmaml-recruitment-2026-dgm-manager-assistant": {
       "title": "CMAML DGM, Manager & Assistant 2026",
@@ -7807,7 +5488,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-25T11:43:55.628Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/gpssb-research-statistical-assistant-recruitment-2026": {
       "title": "GPSSB Research Assistant & Statistical Assistant 2026",
@@ -7842,22 +5523,6 @@
       "firstSeen": "2026-12-25T21:25:31.297Z",
       "lastSeen": "2026-12-31T22:01:07.825Z"
     },
-    "url|https://govtjobsalert.in/indian-army-sports-quota-recruitment-2026": {
-      "title": "Indian Army Sports Quota Recruitment 2026",
-      "url": "https://govtjobsalert.in/indian-army-sports-quota-recruitment-2026/",
-      "category": "defence",
-      "admitCard": false,
-      "posts": null,
-      "quals": [
-        "10th"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-25T21:25:31.297Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
-    },
     "url|https://govtjobsalert.in/abvims-rml-hospital-assistant-professor-recruitment-2026": {
       "title": "ABVIMS RML Hospital Assistant Professor 2026",
       "url": "https://govtjobsalert.in/abvims-rml-hospital-assistant-professor-recruitment-2026/",
@@ -7872,7 +5537,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-26T11:13:19.112Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/nit-arunachal-pradesh-professor-recruitment-2026": {
       "title": "NIT Arunachal Pradesh Professor Recruitment 2026",
@@ -7881,15 +5546,14 @@
       "admitCard": false,
       "posts": 6,
       "quals": [
-        "pg",
-        "graduate"
+        "pg"
       ],
       "closesOn": "2027-01-27T00:00:00.000Z",
       "examDate": null,
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-26T11:13:19.112Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/ossc-ctsre-recruitment-2026": {
       "title": "OSSC CTSRE 2026",
@@ -8006,7 +5670,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-26T11:13:19.112Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/university-of-kerala-engineering-walk-in-recruitment-2026": {
       "title": "University of Kerala Recruitment 2026",
@@ -8032,15 +5696,14 @@
       "admitCard": false,
       "posts": 18,
       "quals": [
-        "10th",
-        "12th"
+        "graduate"
       ],
       "closesOn": "2027-01-22T00:00:00.000Z",
       "examDate": null,
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-26T11:13:19.112Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/hbch-visakhapatnam-assistant-cook-recruitment-2026": {
       "title": "HBCH Visakhapatnam Assistant Cook Walk-in 2026",
@@ -8090,39 +5753,6 @@
       "firstSeen": "2026-12-26T20:14:54.974Z",
       "lastSeen": "2026-12-31T22:01:07.825Z"
     },
-    "url|https://govtjobsalert.in/gmc-nalgonda-recruitment-2026": {
-      "title": "GMC Nalgonda Associate Professor & More",
-      "url": "https://govtjobsalert.in/gmc-nalgonda-recruitment-2026/",
-      "category": "teaching",
-      "admitCard": false,
-      "posts": 43,
-      "quals": [
-        "pg"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-26T20:14:54.974Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
-    },
-    "url|https://govtjobsalert.in/atma-pakur-technology-manager-recruitment-2026": {
-      "title": "ATMA Pakur Block & Assistant Technology Manager 2026",
-      "url": "https://govtjobsalert.in/atma-pakur-technology-manager-recruitment-2026/",
-      "category": "state",
-      "admitCard": false,
-      "posts": 15,
-      "quals": [
-        "graduate",
-        "pg"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-26T20:14:54.974Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
-    },
     "url|https://govtjobsalert.in/mhsc-moradabad-recruitment-2026": {
       "title": "MHSC Moradabad Technical Assistant & More",
       "url": "https://govtjobsalert.in/mhsc-moradabad-recruitment-2026/",
@@ -8130,7 +5760,6 @@
       "admitCard": false,
       "posts": 7,
       "quals": [
-        "diploma",
         "graduate"
       ],
       "closesOn": "2027-01-15T00:00:00.000Z",
@@ -8138,23 +5767,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-27T11:22:44.127Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
-    },
-    "url|https://govtjobsalert.in/asmc-lalitpur-faculty-recruitment-2026": {
-      "title": "ASMC Lalitpur Professor, Associate Professor & More",
-      "url": "https://govtjobsalert.in/asmc-lalitpur-faculty-recruitment-2026/",
-      "category": "teaching",
-      "admitCard": false,
-      "posts": 49,
-      "quals": [
-        "pg"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-27T11:22:44.127Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/deshbandhu-college-guest-faculty-recruitment-2026": {
       "title": "Deshbandhu College Guest Faculty Recruitment 2026",
@@ -8179,7 +5792,6 @@
       "admitCard": false,
       "posts": 27,
       "quals": [
-        "graduate",
         "pg"
       ],
       "closesOn": "2027-01-08T00:00:00.000Z",
@@ -8187,7 +5799,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-27T11:22:44.127Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/svims-tirupati-faculty-recruitment-2026": {
       "title": "SVIMS Tirupati Faculty Professor & More",
@@ -8203,7 +5815,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-27T11:22:44.127Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/madras-high-court-recruitment-2026-143-posts": {
       "title": "Madras High Court Junior Transcriptor & More",
@@ -8253,7 +5865,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-27T11:22:44.127Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/jkssb-sub-inspector-recruitment-2026": {
       "title": "JKSSB SI Sub-Inspector Recruitment 2026",
@@ -8285,7 +5897,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-27T11:22:44.127Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/dfo-latehar-recruitment-2026": {
       "title": "DFO Latehar Team Leader, RS-GIS Expert & More",
@@ -8302,7 +5914,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-27T11:22:44.127Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/ndvsu-teaching-associate-recruitment-2026": {
       "title": "NDVSU Teaching Associate Recruitment 2026",
@@ -8319,56 +5931,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-27T11:22:44.127Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
-    },
-    "url|https://govtjobsalert.in/jipmer-project-recruitment-2026-4": {
-      "title": "JIPMER Project Technical Support III & More",
-      "url": "https://govtjobsalert.in/jipmer-project-recruitment-2026-4/",
-      "category": "medical",
-      "admitCard": false,
-      "posts": 10,
-      "quals": [
-        "graduate",
-        "pg"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-27T11:22:44.127Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
-    },
-    "url|https://govtjobsalert.in/tmc-mumbai-senior-resident-anaesthesiology-recruitment-2026": {
-      "title": "TMC Mumbai Senior Resident Recruitment 2026",
-      "url": "https://govtjobsalert.in/tmc-mumbai-senior-resident-anaesthesiology-recruitment-2026/",
-      "category": "central",
-      "admitCard": false,
-      "posts": null,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-27T11:22:44.127Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
-    },
-    "url|https://govtjobsalert.in/tmc-mumbai-senior-resident-radiation-oncology-2026": {
-      "title": "TMC Mumbai Senior Resident Recruitment 2026",
-      "url": "https://govtjobsalert.in/tmc-mumbai-senior-resident-radiation-oncology-2026/",
-      "category": "central",
-      "admitCard": false,
-      "posts": null,
-      "quals": [
-        "graduate"
-      ],
-      "closesOn": "2026-12-31T00:00:00.000Z",
-      "examDate": null,
-      "exam": null,
-      "origin": "govtjobsalert",
-      "firstSeen": "2026-12-27T11:22:44.127Z",
-      "lastSeen": "2026-12-31T12:38:26.534Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/bmc-mahatma-jyotiba-phule-hospital-icu-recruitment-2026": {
       "title": "BMC Mahatma Jyotiba Phule Hospital Registrar & More",
@@ -8432,7 +5995,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-27T20:51:05.098Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/mahabubabad-district-backlog-recruitment-2026": {
       "title": "Mahabubabad District Backlog Office Subordinate & More",
@@ -8448,7 +6011,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-28T13:36:10.959Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/gmc-jagtial-recruitment-2026": {
       "title": "GMC Jagtial Professor & Tutor Recruitment 2026",
@@ -8464,7 +6027,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-28T13:36:10.959Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/npcil-kalpakkam-maps-recruitment-2026": {
       "title": "NPCIL Kalpakkam MAPS Trainee, Assistant & Nurse 2026",
@@ -8481,7 +6044,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-28T13:36:10.959Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/icds-daman-anganwadi-recruitment-2026": {
       "title": "ICDS Daman Anganwadi Worker & Helper 2026",
@@ -8497,7 +6060,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-28T13:36:10.959Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/becil-recruitment-2026-advt-573": {
       "title": "BECIL Recruitment 2026 Advt 573",
@@ -8514,7 +6077,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-28T13:36:10.959Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/india-optel-project-manager-recruitment-2026": {
       "title": "India Optel Recruitment 2026",
@@ -8530,7 +6093,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-28T13:36:10.959Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/punjab-haryana-high-court-judge-recruitment-2026": {
       "title": "Punjab & Haryana High Court Judge Recruitment 2026",
@@ -8563,7 +6126,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-28T13:36:10.959Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/punjab-haryana-high-court-hsjs-recruitment-2026": {
       "title": "Haryana High Court Judge Additional District & More",
@@ -8595,7 +6158,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T00:42:04.275Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/bisag-n-young-professional-recruitment-2026": {
       "title": "BISAG-N Young Professional Recruitment 2026",
@@ -8612,7 +6175,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T00:42:04.275Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/aiims-bilaspur-vrdl-recruitment-2026": {
       "title": "AIIMS Bilaspur VRDL Project Research Scientist & More",
@@ -8629,7 +6192,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T00:42:04.275Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/kalimpong-sadar-asha-recruitment-2026": {
       "title": "Kalimpong Sadar ASHA Recruitment 2026",
@@ -8645,7 +6208,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T00:42:04.275Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/jagtial-pwd-backlog-recruitment-2026": {
       "title": "Jagtial PwD Backlog Office Subordinate, Watchman & More",
@@ -8662,7 +6225,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T00:42:04.275Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/arwal-district-employment-office-attendant-recruitment-2026": {
       "title": "Arwal Employment Office Attendant Recruitment 2026",
@@ -8694,7 +6257,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T00:42:04.275Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/goa-samagra-shiksha-recruitment-2026": {
       "title": "Goa Samagra Shiksha Contract Teacher & More",
@@ -8711,7 +6274,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T00:42:04.275Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/jkssb-junior-engineer-civil-recruitment-2026": {
       "title": "JKSSB Junior Engineer (Civil) Recruitment 2026",
@@ -8728,7 +6291,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T00:42:04.275Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/nalco-executive-recruitment-2026": {
       "title": "NALCO Deputy Manager, Manager, Senior Manager & More",
@@ -8745,7 +6308,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T00:42:04.275Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/gurugram-district-court-recruitment-2026": {
       "title": "Gurugram District Court Process Server & Peon 2026",
@@ -8761,7 +6324,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T00:42:04.275Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "IBPS Clerk|2026||admit": {
       "title": "IBPS Clerk Main Admit Card 2026",
@@ -8777,7 +6340,7 @@
       "exam": "IBPS Clerk",
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T00:42:04.275Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/neepco-apprentice-recruitment-2026": {
       "title": "NEEPCO Apprentice Recruitment 2026",
@@ -8794,7 +6357,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T12:57:27.349Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/jkssb-constable-telecom-photographer-recruitment-2026": {
       "title": "JKSSB Constable Telecommunication & More",
@@ -8810,7 +6373,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T12:57:27.349Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/jkssb-constable-armed-sdrf-recruitment-2026": {
       "title": "JKSSB Constable Armed & SDRF Recruitment 2026",
@@ -8826,7 +6389,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T12:57:27.349Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/jkssb-police-constable-executive-recruitment-2026": {
       "title": "JKSSB Police Constable Executive Recruitment 2026",
@@ -8842,7 +6405,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T12:57:27.349Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "SSC MTS|||notice": {
       "title": "IIT Bhubaneswar Park Junior Engineer, MTS & More",
@@ -8859,7 +6422,7 @@
       "exam": "SSC MTS",
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T12:57:27.349Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/maharashtra-pm-abhim-heoc-recruitment-2026": {
       "title": "Maharashtra PM-ABHIM HEOC Recruitment 2026",
@@ -8876,7 +6439,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T12:57:27.349Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/nhm-ntr-district-asha-recruitment-2026": {
       "title": "NHM NTR District ASHA Recruitment 2026",
@@ -8893,7 +6456,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T12:57:27.349Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "SSC Stenographer|||notice": {
       "title": "District Court Khurda Senior Stenographer & More",
@@ -8909,7 +6472,7 @@
       "exam": "SSC Stenographer",
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T12:57:27.349Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/dahod-collector-public-prosecutor-recruitment-2026": {
       "title": "Collector Office Dahod Public Prosecutor 2026",
@@ -8925,7 +6488,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T12:57:27.349Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/bric-thsti-recruitment-2026": {
       "title": "BRIC-THSTI Research Officer & More",
@@ -8942,7 +6505,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T12:57:27.349Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/banaskantha-public-prosecutor-recruitment-2026": {
       "title": "Banaskantha Public Prosecutor Recruitment 2026",
@@ -8956,7 +6519,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T12:57:27.349Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/bpbcc-junior-engineer-civil-recruitment-2026": {
       "title": "BPBCC Junior Engineer (Civil) Recruitment 2026",
@@ -8973,7 +6536,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T12:57:27.349Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/icar-cpcri-palm-climber-recruitment-2026": {
       "title": "ICAR-CPCRI Project Assistant Recruitment 2026",
@@ -8989,7 +6552,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T12:57:27.349Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/aiims-mangalagiri-vrdl-recruitment-2026": {
       "title": "AIIMS Mangalagiri VRDL Recruitment 2026",
@@ -9006,7 +6569,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T12:57:27.349Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/csir-neist-jorhat-technician-recruitment-2026": {
       "title": "CSIR NEIST Jorhat Technician Recruitment 2026",
@@ -9023,7 +6586,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T12:57:27.349Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/oicl-ao-recruitment-2026": {
       "title": "Oriental Insurance Administrative Officer 2026",
@@ -9040,7 +6603,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T22:17:46.757Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/esic-medical-college-haridwar-recruitment-2026": {
       "title": "ESIC Medical College Haridwar Senior Resident & More",
@@ -9073,7 +6636,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T22:17:46.757Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/rrb-isolated-categories-application-status-2026": {
       "title": "RRB Isolated Categories Application Status 2026",
@@ -9087,7 +6650,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-29T22:17:46.757Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "RRB ALP|2026||admit": {
       "title": "RRB ALP CBT 2 Exam Date 2026-27 Out, CEN 01/2026 Admit Card, City Slip Link",
@@ -9105,7 +6668,7 @@
       "exam": "RRB ALP",
       "origin": "testbook",
       "firstSeen": "2026-12-29T22:17:46.757Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/krfb-project-engineer-site-supervisor-recruitment-2026": {
       "title": "KRFB Project Engineer & Site Supervisor 2026",
@@ -9122,7 +6685,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-30T12:09:23.811Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/iit-kharagpur-recruitment-2026-junior-executive-78-posts": {
       "title": "IIT Kharagpur Junior Executive & More",
@@ -9139,7 +6702,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-30T12:09:23.811Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/dsssb-recruitment-2026-advt-07-2026": {
       "title": "DSSSB Nursing Officer, Statistical Assistant & More",
@@ -9156,7 +6719,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-30T22:16:23.355Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/dcpu-tiruchirappalli-support-person-recruitment-2026": {
       "title": "DCPU Tiruchirappalli Support Person Recruitment 2026",
@@ -9173,7 +6736,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/iiit-pune-assistant-professor-temporary-recruitment-2026": {
       "title": "IIIT Pune Assistant Professor Recruitment 2026",
@@ -9190,7 +6753,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/esis-hospital-thane-recruitment-2026": {
       "title": "ESIS Thane Medical Officer, SMO & Specialist 2026",
@@ -9206,7 +6769,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/aiims-raipur-faculty-recruitment-2026-phase-iv": {
       "title": "AIIMS Raipur Faculty Professor & More",
@@ -9222,7 +6785,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/shamli-anganwadi-recruitment-2026": {
       "title": "Shamli Anganwadi Recruitment 2026",
@@ -9238,7 +6801,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/hprca-assistant-lecturer-recruitment-2026": {
       "title": "HPRCA Assistant Lecturer Recruitment 2026",
@@ -9255,7 +6818,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/hppa-crid-recruitment-2026": {
       "title": "HPPA CRID Recruitment 2026",
@@ -9272,7 +6835,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/ntpc-assistant-officer-corporate-communication-2026": {
       "title": "NTPC Assistant Officer Recruitment 2026",
@@ -9289,7 +6852,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/mppgcl-recruitment-2026-375-posts": {
       "title": "MPPGCL Recruitment 2026: Plant Assistant, AE, JE & More",
@@ -9306,7 +6869,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/sofed-tripura-recruitment-2026": {
       "title": "SoFED Tripura Accountant Assistant & More",
@@ -9323,7 +6886,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/assam-rifles-technical-tradesman-recruitment-2026": {
       "title": "Assam Rifles Technical & Tradesman Rally 2026",
@@ -9340,7 +6903,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/cgssb-group-4-uniformed-service-recruitment-2026": {
       "title": "CGSSB Group-4 Constable, Prahari & More",
@@ -9356,7 +6919,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/ecil-iti-trade-apprentice-recruitment-2026": {
       "title": "ECIL ITI Apprentice Recruitment 2026",
@@ -9372,7 +6935,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/lssssb-matriculation-level-recruitment-2026": {
       "title": "LSSSSB Matriculation Level Orderly & More",
@@ -9389,7 +6952,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/ap-high-court-recruitment-2026-2060-posts": {
       "title": "AP High Court Office Subordinate & More",
@@ -9406,7 +6969,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/mp-anganwadi-worker-helper-recruitment-2026": {
       "title": "MP Anganwadi Worker & Helper Recruitment 2026 (Phase 2)",
@@ -9422,7 +6985,7 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "url|https://govtjobsalert.in/rrb-annual-calendar-2027": {
       "title": "RRB Annual Calendar 2027",
@@ -9436,10 +6999,10 @@
       "exam": null,
       "origin": "govtjobsalert",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     },
     "RRB NTPC UG|2027||admit": {
-      "title": "RRB NTPC UG Admit Card 2027 Out (Till 4th Jan), 12th Level Hall Ticket Link Active (CEN 07/2026)",
+      "title": "RRB NTPC UG Admit Card 2027 Out (Till 5th Jan), 12th Level Hall Ticket Link Active (CEN 07/2026)",
       "url": "https://testbook.com/news/rrb-ntpc-ug-cen-07-2026-admit-card/",
       "category": "railway",
       "admitCard": true,
@@ -9452,7 +7015,798 @@
       "exam": "RRB NTPC UG",
       "origin": "testbook",
       "firstSeen": "2026-12-31T22:01:07.825Z",
-      "lastSeen": "2026-12-31T22:01:07.825Z"
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/west-bengal-police-rifleman-efr-recruitment-2026": {
+      "title": "West Bengal Police Rifleman Recruitment 2026",
+      "url": "https://govtjobsalert.in/west-bengal-police-rifleman-efr-recruitment-2026/",
+      "category": "police",
+      "admitCard": false,
+      "posts": 985,
+      "quals": [
+        "10th"
+      ],
+      "closesOn": "2027-01-31T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/west-bengal-police-women-sprf-constable-recruitment-2026": {
+      "title": "West Bengal Police Women Constable Recruitment 2026",
+      "url": "https://govtjobsalert.in/west-bengal-police-women-sprf-constable-recruitment-2026/",
+      "category": "police",
+      "admitCard": false,
+      "posts": 1775,
+      "quals": [
+        "10th"
+      ],
+      "closesOn": "2027-02-15T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/osssc-pharmacy-officer-recruitment-2026": {
+      "title": "OSSSC Pharmacy Officer Recruitment 2026",
+      "url": "https://govtjobsalert.in/osssc-pharmacy-officer-recruitment-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 1108,
+      "quals": [
+        "12th",
+        "diploma"
+      ],
+      "closesOn": "2027-02-22T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/jkssb-panchayat-secretary-driver-recruitment-2026": {
+      "title": "JKSSB Junior Assistant, Panchayat Secretary & More",
+      "url": "https://govtjobsalert.in/jkssb-panchayat-secretary-driver-recruitment-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 132,
+      "quals": [
+        "graduate"
+      ],
+      "closesOn": "2027-03-23T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/esic-medical-college-varanasi-faculty-recruitment-2026": {
+      "title": "ESIC Medical College Varanasi Professor & More",
+      "url": "https://govtjobsalert.in/esic-medical-college-varanasi-faculty-recruitment-2026/",
+      "category": "teaching",
+      "admitCard": false,
+      "posts": 15,
+      "quals": [
+        "pg"
+      ],
+      "closesOn": "2027-01-13T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/arias-junior-engineer-civil-recruitment-2026": {
+      "title": "ARIAS Junior Engineer (Civil) Recruitment 2026",
+      "url": "https://govtjobsalert.in/arias-junior-engineer-civil-recruitment-2026/",
+      "category": "psu",
+      "admitCard": false,
+      "posts": 10,
+      "quals": [
+        "diploma",
+        "graduate"
+      ],
+      "closesOn": "2027-01-07T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/mppsc-state-engineering-service-exam-2026-recruitment": {
+      "title": "MPPSC Assistant Engineer Recruitment 2026",
+      "url": "https://govtjobsalert.in/mppsc-state-engineering-service-exam-2026-recruitment/",
+      "category": "psu",
+      "admitCard": false,
+      "posts": 16,
+      "quals": [
+        "graduate"
+      ],
+      "closesOn": "2027-02-07T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/hppwd-multi-task-worker-recruitment-2026": {
+      "title": "HPPWD Multi Task Worker Recruitment 2026",
+      "url": "https://govtjobsalert.in/hppwd-multi-task-worker-recruitment-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 5,
+      "quals": [
+        "10th"
+      ],
+      "closesOn": "2027-01-11T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/aiims-rishikesh-tutor-demonstrator-recruitment-2026": {
+      "title": "AIIMS Rishikesh Tutor/Demonstrator Recruitment 2026",
+      "url": "https://govtjobsalert.in/aiims-rishikesh-tutor-demonstrator-recruitment-2026/",
+      "category": "medical",
+      "admitCard": false,
+      "posts": 30,
+      "quals": [
+        "pg"
+      ],
+      "closesOn": "2027-02-08T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/svims-tirupati-mrc-project-recruitment-2026": {
+      "title": "SVIMS Tirupati Drivers, DEO & More",
+      "url": "https://govtjobsalert.in/svims-tirupati-mrc-project-recruitment-2026/",
+      "category": "psu",
+      "admitCard": false,
+      "posts": 8,
+      "quals": [
+        "10th",
+        "12th"
+      ],
+      "closesOn": "2027-01-05T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/gsdma-district-project-officer-recruitment-2026": {
+      "title": "GSDMA District Project Officer Recruitment 2026",
+      "url": "https://govtjobsalert.in/gsdma-district-project-officer-recruitment-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 1,
+      "quals": [
+        "pg"
+      ],
+      "closesOn": "2027-01-22T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/ripans-faculty-recruitment-2026": {
+      "title": "RIPANS Professor, Assistant Professor & More 2026",
+      "url": "https://govtjobsalert.in/ripans-faculty-recruitment-2026/",
+      "category": "teaching",
+      "admitCard": false,
+      "posts": 14,
+      "quals": [
+        "pg"
+      ],
+      "closesOn": "2027-01-14T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/hsfdc-accountant-recruitment-2026": {
+      "title": "HSFDC Accountant Recruitment 2026",
+      "url": "https://govtjobsalert.in/hsfdc-accountant-recruitment-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 10,
+      "quals": [
+        "graduate"
+      ],
+      "closesOn": "2027-01-11T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/wcd-durg-mission-vatsalya-recruitment-2026": {
+      "title": "WCD Durg Counselor, Educator & More",
+      "url": "https://govtjobsalert.in/wcd-durg-mission-vatsalya-recruitment-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 10,
+      "quals": [
+        "12th",
+        "graduate"
+      ],
+      "closesOn": "2027-01-15T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/mcd-glmh-senior-resident-recruitment-2026": {
+      "title": "MCD GLMH Senior Resident Gynaecology & More",
+      "url": "https://govtjobsalert.in/mcd-glmh-senior-resident-recruitment-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 9,
+      "quals": [
+        "pg"
+      ],
+      "closesOn": "2027-01-18T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/cmoh-murshidabad-recruitment-2026-2": {
+      "title": "CMOH Murshidabad Medical Officer, Pharmacist & More",
+      "url": "https://govtjobsalert.in/cmoh-murshidabad-recruitment-2026-2/",
+      "category": "medical",
+      "admitCard": false,
+      "posts": 131,
+      "quals": [
+        "diploma",
+        "graduate"
+      ],
+      "closesOn": "2027-01-22T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/iti-limited-bangalore-apprentice-recruitment-2026-2": {
+      "title": "ITI Limited Bangalore Apprentice Recruitment 2026",
+      "url": "https://govtjobsalert.in/iti-limited-bangalore-apprentice-recruitment-2026-2/",
+      "category": "psu",
+      "admitCard": false,
+      "posts": 10,
+      "quals": [
+        "iti",
+        "diploma"
+      ],
+      "closesOn": "2027-01-08T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/nitk-group-a-non-teaching-recruitment-2026": {
+      "title": "NITK Group A Non-Teaching Assistant Registrar & More",
+      "url": "https://govtjobsalert.in/nitk-group-a-non-teaching-recruitment-2026/",
+      "category": "teaching",
+      "admitCard": false,
+      "posts": 10,
+      "quals": [
+        "pg",
+        "graduate"
+      ],
+      "closesOn": "2027-01-23T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/kea-motor-vehicle-inspector-rpc-recruitment-2026": {
+      "title": "KEA Motor Vehicle Inspector (RPC) Recruitment 2026",
+      "url": "https://govtjobsalert.in/kea-motor-vehicle-inspector-rpc-recruitment-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 70,
+      "quals": [
+        "diploma",
+        "graduate"
+      ],
+      "closesOn": "2027-01-25T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/jipmer-assistant-professor-recruitment-2026": {
+      "title": "JIPMER Assistant Professor Recruitment 2026",
+      "url": "https://govtjobsalert.in/jipmer-assistant-professor-recruitment-2026/",
+      "category": "teaching",
+      "admitCard": false,
+      "posts": 40,
+      "quals": [
+        "pg"
+      ],
+      "closesOn": "2027-01-30T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/iit-delhi-assistant-professor-special-drive-recruitment-2027": {
+      "title": "IIT Delhi Assistant Professor Special Recruitment 2027",
+      "url": "https://govtjobsalert.in/iit-delhi-assistant-professor-special-drive-recruitment-2027/",
+      "category": "teaching",
+      "admitCard": false,
+      "posts": null,
+      "quals": [
+        "pg"
+      ],
+      "closesOn": "2027-04-30T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/rrc-ser-act-apprentice-recruitment-2026-27": {
+      "title": "RRC SER Act Apprentice Recruitment 2026-27",
+      "url": "https://govtjobsalert.in/rrc-ser-act-apprentice-recruitment-2026-27/",
+      "category": "railway",
+      "admitCard": false,
+      "posts": 3565,
+      "quals": [
+        "10th",
+        "iti"
+      ],
+      "closesOn": "2027-01-29T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/iit-bombay-technical-superintendent-recruitment-2026": {
+      "title": "IIT Bombay Technical Superintendent & More",
+      "url": "https://govtjobsalert.in/iit-bombay-technical-superintendent-recruitment-2026/",
+      "category": "medical",
+      "admitCard": false,
+      "posts": 15,
+      "quals": [
+        "diploma",
+        "graduate"
+      ],
+      "closesOn": "2027-01-29T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/kea-motor-vehicle-inspector-recruitment-2026": {
+      "title": "KEA Motor Vehicle Inspector Recruitment 2026",
+      "url": "https://govtjobsalert.in/kea-motor-vehicle-inspector-recruitment-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 14,
+      "quals": [
+        "10th",
+        "diploma"
+      ],
+      "closesOn": "2027-01-25T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/sjhifm-recruitment-2026": {
+      "title": "SJHIFM Interns, Divisional Coordinator & More",
+      "url": "https://govtjobsalert.in/sjhifm-recruitment-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 26,
+      "quals": [
+        "graduate",
+        "pg"
+      ],
+      "closesOn": "2027-01-20T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/sjhifm-district-field-associate-recruitment-2026": {
+      "title": "SJHIFM District Field Associate Recruitment 2026",
+      "url": "https://govtjobsalert.in/sjhifm-district-field-associate-recruitment-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 23,
+      "quals": [
+        "graduate"
+      ],
+      "closesOn": "2027-01-06T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/panchmahal-collector-public-prosecutor-recruitment-2026": {
+      "title": "Panchmahal Collector Office Recruitment 2026",
+      "url": "https://govtjobsalert.in/panchmahal-collector-public-prosecutor-recruitment-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 10,
+      "quals": [
+        "graduate"
+      ],
+      "closesOn": "2027-01-08T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/cmo-ghazipur-urban-asha-recruitment-2026": {
+      "title": "CMO Ghazipur Urban ASHA Recruitment 2026",
+      "url": "https://govtjobsalert.in/cmo-ghazipur-urban-asha-recruitment-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 57,
+      "quals": [
+        "10th"
+      ],
+      "closesOn": "2027-01-05T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/dhs-mayiladuthurai-recruitment-2026": {
+      "title": "DHS Mayiladuthurai Doctor, Lab Technician & More",
+      "url": "https://govtjobsalert.in/dhs-mayiladuthurai-recruitment-2026/",
+      "category": "medical",
+      "admitCard": false,
+      "posts": 8,
+      "quals": [
+        "diploma",
+        "graduate"
+      ],
+      "closesOn": "2027-01-11T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/nagarkurnool-pwd-backlog-recruitment-2026": {
+      "title": "Nagarkurnool District Backlog Recruitment 2026",
+      "url": "https://govtjobsalert.in/nagarkurnool-pwd-backlog-recruitment-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 21,
+      "quals": [
+        "10th",
+        "graduate"
+      ],
+      "closesOn": "2027-01-16T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/dio-idex-program-director-executive-recruitment-2026": {
+      "title": "DIO Program Director & Program Executive 2026",
+      "url": "https://govtjobsalert.in/dio-idex-program-director-executive-recruitment-2026/",
+      "category": "defence",
+      "admitCard": false,
+      "posts": 13,
+      "quals": [
+        "graduate",
+        "pg"
+      ],
+      "closesOn": "2027-02-05T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/mssidc-paithani-weaving-training-recruitment-2026": {
+      "title": "MSSIDC Trainee, Trainer & Co-Trainer Recruitment 2026",
+      "url": "https://govtjobsalert.in/mssidc-paithani-weaving-training-recruitment-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 32,
+      "quals": [
+        "10th"
+      ],
+      "closesOn": "2027-01-20T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/aiish-mysore-recruitment-2026-slp-audiologist": {
+      "title": "AIISH Mysore Speech Language Pathologist Grade I & More",
+      "url": "https://govtjobsalert.in/aiish-mysore-recruitment-2026-slp-audiologist/",
+      "category": "central",
+      "admitCard": false,
+      "posts": 8,
+      "quals": [
+        "pg"
+      ],
+      "closesOn": "2027-01-07T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/thsti-walk-in-recruitment-2026-project-research-associate": {
+      "title": "THSTI Project Associate-I, Project Associate-II & More",
+      "url": "https://govtjobsalert.in/thsti-walk-in-recruitment-2026-project-research-associate/",
+      "category": "central",
+      "admitCard": false,
+      "posts": 8,
+      "quals": [
+        "pg"
+      ],
+      "closesOn": "2027-01-15T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/nios-walk-in-recruitment-2026": {
+      "title": "NIOS Walk-in Recruitment 2026",
+      "url": "https://govtjobsalert.in/nios-walk-in-recruitment-2026/",
+      "category": "central",
+      "admitCard": false,
+      "posts": 10,
+      "quals": [
+        "graduate",
+        "pg"
+      ],
+      "closesOn": "2027-01-04T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/aiims-delhi-irch-project-recruitment-2026": {
+      "title": "AIIMS Delhi IRCH Project Recruitment 2026",
+      "url": "https://govtjobsalert.in/aiims-delhi-irch-project-recruitment-2026/",
+      "category": "medical",
+      "admitCard": false,
+      "posts": 6,
+      "quals": [
+        "graduate",
+        "pg"
+      ],
+      "closesOn": "2027-01-12T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/smp-kolkata-commander-dredger-despatch-recruitment-2026": {
+      "title": "SMP Kolkata Commander Recruitment 2026",
+      "url": "https://govtjobsalert.in/smp-kolkata-commander-dredger-despatch-recruitment-2026/",
+      "category": "central",
+      "admitCard": false,
+      "posts": 6,
+      "quals": [
+        "graduate"
+      ],
+      "closesOn": "2027-01-08T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/southern-railway-senior-resident-recruitment-2026": {
+      "title": "Southern Railway Senior Resident Cardiology & More",
+      "url": "https://govtjobsalert.in/southern-railway-senior-resident-recruitment-2026/",
+      "category": "railway",
+      "admitCard": false,
+      "posts": 5,
+      "quals": [
+        "diploma",
+        "graduate"
+      ],
+      "closesOn": "2027-01-08T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/jnpa-hr-executive-assistant-hindi-typist-recruitment-2026": {
+      "title": "JNPA HR Executive, Executive Assistant & More",
+      "url": "https://govtjobsalert.in/jnpa-hr-executive-assistant-hindi-typist-recruitment-2026/",
+      "category": "central",
+      "admitCard": false,
+      "posts": 8,
+      "quals": [
+        "graduate",
+        "pg"
+      ],
+      "closesOn": "2027-01-28T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/echs-panaji-sindhudurg-recruitment-2026": {
+      "title": "ECHS Panaji & Sindhudurg Medical Officer & More",
+      "url": "https://govtjobsalert.in/echs-panaji-sindhudurg-recruitment-2026/",
+      "category": "medical",
+      "admitCard": false,
+      "posts": 10,
+      "quals": [
+        "12th",
+        "diploma"
+      ],
+      "closesOn": "2027-01-15T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/rcf-thal-honorary-panel-doctor-recruitment-2026": {
+      "title": "RCF Thal Specialist, Super Specialist & More",
+      "url": "https://govtjobsalert.in/rcf-thal-honorary-panel-doctor-recruitment-2026/",
+      "category": "medical",
+      "admitCard": false,
+      "posts": 36,
+      "quals": [
+        "graduate"
+      ],
+      "closesOn": "2027-01-12T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/prsc-punjab-recruitment-2026-2": {
+      "title": "PRSC Punjab Geospatial Assistant & More",
+      "url": "https://govtjobsalert.in/prsc-punjab-recruitment-2026-2/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 23,
+      "quals": [
+        "diploma",
+        "graduate"
+      ],
+      "closesOn": "2027-01-25T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/edcil-consultant-recruitment-2026-rajasthan": {
+      "title": "EdCIL Consultant Recruitment 2026",
+      "url": "https://govtjobsalert.in/edcil-consultant-recruitment-2026-rajasthan/",
+      "category": "psu",
+      "admitCard": false,
+      "posts": 22,
+      "quals": [
+        "pg"
+      ],
+      "closesOn": "2027-01-11T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/iit-bombay-jr-mechanic-jr-lab-assistant-recruitment-2026": {
+      "title": "IIT Bombay Jr. Mechanic & Jr. Lab Assistant 2026",
+      "url": "https://govtjobsalert.in/iit-bombay-jr-mechanic-jr-lab-assistant-recruitment-2026/",
+      "category": "central",
+      "admitCard": false,
+      "posts": 15,
+      "quals": [
+        "iti",
+        "diploma"
+      ],
+      "closesOn": "2027-01-28T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "url|https://govtjobsalert.in/asbb-internship-biodiversity-2026": {
+      "title": "ASBB Internship 2026",
+      "url": "https://govtjobsalert.in/asbb-internship-biodiversity-2026/",
+      "category": "state",
+      "admitCard": false,
+      "posts": 32,
+      "quals": [
+        "graduate",
+        "pg"
+      ],
+      "closesOn": "2027-01-06T00:00:00.000Z",
+      "examDate": null,
+      "exam": null,
+      "origin": "govtjobsalert",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "AFCAT|2027|1|notice": {
+      "title": "AFCAT Notification 2027 Out @afcat.edcil.co.in, For 284 IAF AFCAT 1 Vacancies",
+      "url": "https://testbook.com/news/afcat-1-2027-notification-pdf-out/",
+      "category": "defence",
+      "admitCard": false,
+      "posts": null,
+      "quals": [
+        "graduate"
+      ],
+      "closesOn": "2027-12-11T00:00:00.000Z",
+      "examDate": "2027-01-31T00:00:00.000Z",
+      "exam": "AFCAT",
+      "origin": "testbook",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "NDA|2026|2|notice": {
+      "title": "NDA 2 Registration Form 2026 Out, Application Dates, Online Form Fee, Registration Link Active @upsc.gov.in",
+      "url": "https://testbook.com/news/upsc-nda-2-apply-online-2026-out/",
+      "category": "defence",
+      "admitCard": false,
+      "posts": null,
+      "quals": [
+        "12th"
+      ],
+      "closesOn": "2027-12-22T00:00:00.000Z",
+      "examDate": "2027-04-11T00:00:00.000Z",
+      "exam": "NDA",
+      "origin": "testbook",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
+    },
+    "SSC Stenographer|2026||admit": {
+      "title": "SSC Stenographer Skill Test 2026-27 Date Out, Admit Card Link for Grade C & D",
+      "url": "https://testbook.com/news/ssc-stenographer-skill-test-2026-27-date-out/",
+      "category": "ssc",
+      "admitCard": true,
+      "posts": null,
+      "quals": [
+        "12th"
+      ],
+      "closesOn": null,
+      "examDate": null,
+      "exam": "SSC Stenographer",
+      "origin": "testbook",
+      "firstSeen": "2027-01-01T13:05:33.072Z",
+      "lastSeen": "2027-01-01T13:05:33.072Z"
     }
   }
 }
